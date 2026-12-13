@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 R = ROOT / "results"
-AGENSI_URL = "https://www.agensi.io/creators/muhammad-shahmeer"
+AGENSI_URL = "https://www.agensi.io/skills/design-qa-accessibility-reviewer-for-ai-built-uis"
 PRICE = "$12"
 GH = "https://github.com/m-shahmeer-kz/design-qa-reviewer"
 e = html.escape

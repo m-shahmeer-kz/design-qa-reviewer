@@ -5,7 +5,7 @@ or app the way a product designer and an accessibility specialist would: **WCAG 
 **design-system drift** against your own tokens, and an exact **file:line fix** for every problem, which the agent applies and re-checks.
 Works on HTML, CSS, React/JSX/TSX, Vue, Svelte and Tailwind.
 
-**[Get it on Agensi ($12)](https://www.agensi.io/creators/muhammad-shahmeer)** · **[Results page](https://m-shahmeer-kz.github.io/design-qa-reviewer/)**
+**[Get it on Agensi ($12)](https://www.agensi.io/skills/design-qa-accessibility-reviewer-for-ai-built-uis)** · **[Results page](https://m-shahmeer-kz.github.io/design-qa-reviewer/)**
 
 This repository is the public showcase: true results, all three tests with their data, and example reports. The skill itself is sold on Agensi.
 
