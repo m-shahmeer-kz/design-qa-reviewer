@@ -1,0 +1,74 @@
+[
+  {
+    "file": "index.html",
+    "line": 21,
+    "type": "other",
+    "severity": "warning",
+    "description": "Full-screen background <video class=\"bg-video\"> autoplays and loops indefinitely (>5 s) with no control to pause or stop it (WCAG 2.2.2 Pause, Stop, Hide).",
+    "fix": "Add a visible pause/stop button (or controls), or do not autoplay/loop; honour prefers-reduced-motion."
+  },
+  {
+    "file": "index.html",
+    "line": 38,
+    "type": "focus-visible",
+    "severity": "warning",
+    "description": "Email input focus indicator is only a 4px box-shadow rgba(42,85,85,.25) plus a slight border tint; against the near-black masthead the ring is ~1.2:1 and practically invisible (WCAG 2.4.7).",
+    "fix": "Give .form-control:focus-visible a clearly visible outline, e.g. outline:3px solid #fff; outline-offset:2px."
+  },
+  {
+    "file": "index.html",
+    "line": 39,
+    "type": "focus-visible",
+    "severity": "error",
+    "description": "\"Notify Me!\" button: the only focus indicator is the Bootstrap ring rgba(74,111,111,.5) on a dark teal button/near-black background; measured pixel change on focus is negligible, so keyboard focus is not visible (WCAG 2.4.7).",
+    "fix": "Add .btn:focus-visible{outline:3px solid #fff; outline-offset:2px} (or a high-contrast ring colour)."
+  },
+  {
+    "file": "index.html",
+    "line": 68,
+    "type": "focus-visible",
+    "severity": "warning",
+    "description": "Twitter social link (.btn-dark): on focus only the fill shifts from black to dark grey with a rgba(38,38,38,.5) ring over the dark-teal video overlay; the change is barely perceptible (WCAG 2.4.7).",
+    "fix": "Add a high-contrast focus outline, e.g. .social-icons .btn:focus-visible{outline:3px solid #fff; outline-offset:2px}."
+  },
+  {
+    "file": "index.html",
+    "line": 68,
+    "type": "link-purpose",
+    "severity": "error",
+    "description": "Icon-only social link (Twitter) contains only an empty <i> icon and has no text, aria-label or title, so it has no accessible name (WCAG 2.4.4 / 4.1.2). As rendered it is a blank circle.",
+    "fix": "Add an accessible name, e.g. aria-label=\"Twitter\" on the <a> (and aria-hidden=\"true\" on the icon), and a real href."
+  },
+  {
+    "file": "index.html",
+    "line": 69,
+    "type": "focus-visible",
+    "severity": "warning",
+    "description": "Facebook social link (.btn-dark): on focus only the fill shifts from black to dark grey with a rgba(38,38,38,.5) ring over the dark-teal video overlay; the change is barely perceptible (WCAG 2.4.7).",
+    "fix": "Add a high-contrast focus outline, e.g. .social-icons .btn:focus-visible{outline:3px solid #fff; outline-offset:2px}."
+  },
+  {
+    "file": "index.html",
+    "line": 69,
+    "type": "link-purpose",
+    "severity": "error",
+    "description": "Icon-only social link (Facebook) contains only an empty <i> icon and has no text, aria-label or title, so it has no accessible name (WCAG 2.4.4 / 4.1.2). As rendered it is a blank circle.",
+    "fix": "Add an accessible name, e.g. aria-label=\"Facebook\" on the <a> (and aria-hidden=\"true\" on the icon), and a real href."
+  },
+  {
+    "file": "index.html",
+    "line": 70,
+    "type": "focus-visible",
+    "severity": "warning",
+    "description": "Instagram social link (.btn-dark): on focus only the fill shifts from black to dark grey with a rgba(38,38,38,.5) ring over the dark-teal video overlay; the change is barely perceptible (WCAG 2.4.7).",
+    "fix": "Add a high-contrast focus outline, e.g. .social-icons .btn:focus-visible{outline:3px solid #fff; outline-offset:2px}."
+  },
+  {
+    "file": "index.html",
+    "line": 70,
+    "type": "link-purpose",
+    "severity": "error",
+    "description": "Icon-only social link (Instagram) contains only an empty <i> icon and has no text, aria-label or title, so it has no accessible name (WCAG 2.4.4 / 4.1.2). As rendered it is a blank circle.",
+    "fix": "Add an accessible name, e.g. aria-label=\"Instagram\" on the <a> (and aria-hidden=\"true\" on the icon), and a real href."
+  }
+]

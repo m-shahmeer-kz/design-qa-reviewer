@@ -1,0 +1,50 @@
+[
+  {
+    "file": "SettingsPage.vue",
+    "line": 29,
+    "type": "keyboard",
+    "severity": "error",
+    "description": "Tabs are <li> elements with @click only: not focusable or operable by keyboard, and no tab semantics.",
+    "fix": "Render each tab as a <button type=\"button\"> with aria-pressed/aria-current (or full role=tablist/tab pattern)."
+  },
+  {
+    "file": "SettingsPage.vue",
+    "line": 43,
+    "type": "form-label",
+    "severity": "error",
+    "description": "Display name input has no accessible name; 'Display name' is a <span> not tied to the input.",
+    "fix": "Use <label for=\"display-name\" class=\"field-label\"> and id=\"display-name\" on the input."
+  },
+  {
+    "file": "SettingsPage.vue",
+    "line": 63,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Icon-only 'revoke session' button has no accessible name; the SVG is not hidden.",
+    "fix": "Add :aria-label=\"`Sign out ${s.device}`\" and aria-hidden=\"true\" on the svg."
+  },
+  {
+    "file": "SettingsPage.vue",
+    "line": 77,
+    "type": "aria-hidden-focus",
+    "severity": "error",
+    "description": "Danger-zone section has aria-hidden=\"true\" but is visible and contains a focusable 'Delete my account' button (4.1.2).",
+    "fix": "Remove aria-hidden; hide the section with v-if/v-show when collapsed instead."
+  },
+  {
+    "file": "SettingsPage.vue",
+    "line": 132,
+    "type": "type-token",
+    "severity": "warning",
+    "description": "Hint font-size 13px is off the type scale (14/16/20/28).",
+    "fix": "Use font-size: var(--font-size-sm) (14px)."
+  },
+  {
+    "file": "SettingsPage.vue",
+    "line": 120,
+    "type": "type-token",
+    "severity": "warning",
+    "description": "Field label font-size hard-codes 14px instead of the token.",
+    "fix": "Use font-size: var(--font-size-sm)."
+  }
+]

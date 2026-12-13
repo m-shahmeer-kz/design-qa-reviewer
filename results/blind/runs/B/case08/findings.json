@@ -1,0 +1,50 @@
+[
+  {
+    "file": "index.html",
+    "line": 45,
+    "type": "other",
+    "severity": "error",
+    "description": ".overlay sets display: grid, which overrides the [hidden] attribute, so the 'hidden' archive dialog and its overlay are always rendered on load, covering and blocking the whole page (pointer and visual).",
+    "fix": "Add .overlay[hidden] { display: none; } so the hidden attribute is respected."
+  },
+  {
+    "file": "index.html",
+    "line": 64,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Modal hint uses --color-faint #a3a3a3 on white: 2.52:1 at 14px.",
+    "fix": "Use var(--color-muted) (#595959, 7:1)."
+  },
+  {
+    "file": "index.html",
+    "line": 77,
+    "type": "focus-visible",
+    "severity": "error",
+    "description": ".modal-close:focus removes the outline with no replacement focus style.",
+    "fix": "Keep outline: none only alongside a :focus-visible outline like .btn."
+  },
+  {
+    "file": "index.html",
+    "line": 116,
+    "type": "keyboard",
+    "severity": "warning",
+    "description": "Dialog has no Escape-to-close, no focus containment and does not return focus to the trigger on close.",
+    "fix": "Handle Escape, trap Tab within the dialog, restore focus to the opener on close."
+  },
+  {
+    "file": "index.html",
+    "line": 117,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Close (X) icon button has no accessible name.",
+    "fix": "Add aria-label=\"Close dialog\" and aria-hidden on the svg."
+  },
+  {
+    "file": "index.html",
+    "line": 130,
+    "type": "tabindex",
+    "severity": "error",
+    "description": "Positive tabindex=\"2\" on the Archive button breaks the natural focus order.",
+    "fix": "Remove tabindex."
+  }
+]

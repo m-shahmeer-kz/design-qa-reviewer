@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects · Brightdesk</title>
+  <style>
+    :root {
+      --color-text: #171717;
+      --color-muted: #595959;
+      --color-faint: #a3a3a3;
+      --color-surface: #ffffff;
+      --color-overlay: rgba(23, 23, 23, 0.6);
+      --color-border: #e5e5e5;
+      --color-danger: #e11d48;
+      --color-danger-hover: #be123c;
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --text-sm: 14px;
+      --text-base: 16px;
+      --text-lg: 20px;
+      --text-xl: 24px;
+    }
+    body {
+      margin: 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      font-size: var(--text-base);
+      color: var(--color-text);
+    }
+    .page { padding: var(--space-8); }
+    .project-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: var(--space-4) 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+    .overlay {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: var(--color-overlay);
+    }
+    .modal {
+      position: relative;
+      width: min(480px, 92vw);
+      padding: var(--space-6);
+      border-radius: 12px;
+      background: var(--color-surface);
+    }
+    .modal-title {
+      margin: 0 0 var(--space-2);
+      font-size: var(--text-xl);
+    }
+    .modal-body { margin: 0 0 var(--space-4); line-height: 1.5; }
+    .modal-hint {
+      margin: 0 0 var(--space-6);
+      font-size: var(--text-sm);
+      color: var(--color-muted);
+    }
+    .modal-close {
+      position: absolute;
+      top: var(--space-3);
+      right: var(--space-3);
+      padding: var(--space-1);
+      border: 0;
+      background: transparent;
+      color: var(--color-muted);
+      cursor: pointer;
+    }
+    .modal-close:focus-visible {
+      outline: 2px solid var(--color-text);
+      outline-offset: 2px;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: var(--space-3);
+    }
+    .btn {
+      padding: var(--space-2) var(--space-4);
+      border-radius: 8px;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:focus { outline: none; }
+    .btn:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
+    .btn-secondary {
+      border: 1px solid var(--color-border);
+      background: var(--color-surface);
+      color: var(--color-muted);
+    }
+    .btn-danger {
+      border: 0;
+      background: var(--color-danger);
+      color: var(--color-surface);
+    }
+    .btn-danger:hover { background: var(--color-danger-hover); }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>Projects</h1>
+    <div class="project-row">
+      <span>Q3 Website relaunch</span>
+      <button class="btn btn-secondary" type="button" onclick="openDialog()">Archive project</button>
+    </div>
+  </main>
+
+  <div class="overlay" id="archive-overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="archive-title" tabindex="-1" id="archive-dialog">
+      <button class="modal-close" type="button" aria-label="Close" onclick="closeDialog()">
+        <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 5l10 10M15 5L5 15" />
+        </svg>
+      </button>
+      <h2 class="modal-title" id="archive-title">Archive “Q3 Website relaunch”?</h2>
+      <p class="modal-body">
+        Archived projects are hidden from your team’s sidebar and stop sending
+        notifications. Files and comments are kept.
+      </p>
+      <p class="modal-hint">You can restore it any time from Settings → Archive.</p>
+      <div class="modal-actions">
+        <button class="btn btn-secondary" type="button" onclick="closeDialog()">Cancel</button>
+        <button class="btn btn-danger" type="button" onclick="archiveProject()">Archive project</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const overlay = document.getElementById("archive-overlay");
+    function openDialog() {
+      overlay.hidden = false;
+      document.getElementById("archive-dialog").focus();
+    }
+    function closeDialog() { overlay.hidden = true; }
+    function archiveProject() { closeDialog(); }
+  </script>
+</body>
+</html>

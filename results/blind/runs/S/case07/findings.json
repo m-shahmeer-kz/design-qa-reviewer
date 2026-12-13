@@ -1,0 +1,42 @@
+[
+  {
+    "file": "Navbar.tsx",
+    "line": 19,
+    "type": "aria-hidden-focus",
+    "severity": "error",
+    "description": "Announcement banner is aria-hidden=\"true\" but contains a focusable 'Dismiss' button and meaningful text.",
+    "fix": "Remove aria-hidden from the banner."
+  },
+  {
+    "file": "Navbar.tsx",
+    "line": 52,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Inactive nav links: text-indigo-300 (#a5b4fc) on bg-indigo-600 (#4f46e5) is 3.15:1, needs 4.5:1 (14px).",
+    "fix": "Use text-indigo-100 (#e0e7ff) with hover:text-white."
+  },
+  {
+    "file": "Navbar.tsx",
+    "line": 83,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Mobile menu toggle is icon-only with no accessible name or expanded state.",
+    "fix": "Add aria-label=\"Open main menu\"/\"Close main menu\", aria-expanded={open}, aria-hidden on the icons."
+  },
+  {
+    "file": "MobileMenu.tsx",
+    "line": 19,
+    "type": "focus-visible",
+    "severity": "error",
+    "description": "Mobile menu links use focus:outline-none with no replacement focus indicator.",
+    "fix": "Replace with focus:outline-none focus-visible:ring-2 focus-visible:ring-white (or remove the class)."
+  },
+  {
+    "file": "Navbar.tsx",
+    "line": 78,
+    "type": "spacing-token",
+    "severity": "warning",
+    "description": "px-[13px] is off the Tailwind spacing scale.",
+    "fix": "Use px-3 (12px)."
+  }
+]

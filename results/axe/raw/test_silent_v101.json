@@ -1,0 +1,659 @@
+[
+ {
+  "page": "astral",
+  "class": "contrast",
+  "dq": "32",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Text contrast 4.48:1 is below 4.5:1 (normal text, 18.6667px/300).",
+  "el": "<p data-dqid=\"32\">Phasellus enim sapien, blandit ullamcorp\u2026"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "36",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"36\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "39",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"39\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "42",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"42\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "45",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"45\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "48",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"48\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "51",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"51\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "54",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"54\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "57",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"57\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "60",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"60\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "63",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"63\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "66",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"66\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "astral",
+  "class": "control-name",
+  "dq": "69",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"69\" href=\"#\" class=\"image fit\">"
+ },
+ {
+  "page": "big-picture",
+  "class": "contrast",
+  "dq": "87",
+  "via": "both",
+  "state": "visible",
+  "msg": "Text contrast 1.95:1 is below 4.5:1 (normal text, 17.3333px/300).",
+  "el": "<input data-dqid=\"87\" type=\"submit\" value=\"Send Message\">"
+ },
+ {
+  "page": "big-picture",
+  "class": "link-in-text",
+  "dq": "111",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link in running text has no underline and only 1.19:1 contrast with the text around it.",
+  "el": "<a data-dqid=\"111\" href=\"https://html5up.net\">HTML5 UP"
+ },
+ {
+  "page": "dimension",
+  "class": "control-name",
+  "dq": "130",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"130\" href=\"#\" class=\"icon fa-twitter\">Twitter"
+ },
+ {
+  "page": "dimension",
+  "class": "control-name",
+  "dq": "133",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"133\" href=\"#\" class=\"icon fa-facebook\">Facebook"
+ },
+ {
+  "page": "dimension",
+  "class": "control-name",
+  "dq": "136",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"136\" href=\"#\" class=\"icon fa-instagram\">Instagram"
+ },
+ {
+  "page": "dimension",
+  "class": "control-name",
+  "dq": "139",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"139\" href=\"#\" class=\"icon fa-github\">Github"
+ },
+ {
+  "page": "dimension",
+  "class": "control-name",
+  "dq": "70",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"70\" href=\"#\" class=\"icon fa-twitter\">Twitter"
+ },
+ {
+  "page": "dimension",
+  "class": "control-name",
+  "dq": "73",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"73\" href=\"#\" class=\"icon fa-facebook\">Facebook"
+ },
+ {
+  "page": "dimension",
+  "class": "control-name",
+  "dq": "76",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"76\" href=\"#\" class=\"icon fa-instagram\">Instagram"
+ },
+ {
+  "page": "dimension",
+  "class": "control-name",
+  "dq": "79",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"79\" href=\"#\" class=\"icon fa-github\">GitHub"
+ },
+ {
+  "page": "ethereal",
+  "class": "contrast",
+  "dq": "338",
+  "via": "render",
+  "state": "visible",
+  "msg": "Text contrast 2.84:1 is below 4.5:1 (normal text, 11.52px/700; computed styles).",
+  "el": "<input> Send Message"
+ },
+ {
+  "page": "ethereal",
+  "class": "contrast",
+  "dq": "340",
+  "via": "render",
+  "state": "visible",
+  "msg": "Text contrast 2.38:1 is below 4.5:1 (normal text, 11.52px/700; pixels behind the text (10t",
+  "el": "<input> Reset"
+ },
+ {
+  "page": "lens",
+  "class": "contrast",
+  "dq": "13",
+  "via": "static",
+  "state": "visible",
+  "msg": "Text contrast 2.32:1 is below 4.5:1 (normal text, 14.6667px/400).",
+  "el": "<p data-dqid=\"13\">Just another fine responsive site templa\u2026"
+ },
+ {
+  "page": "lens",
+  "class": "contrast",
+  "dq": "14",
+  "via": "static",
+  "state": "visible",
+  "msg": "Text contrast 2.32:1 is below 4.5:1 (normal text, 14.6667px/400).",
+  "el": "<a data-dqid=\"14\" href=\"http://html5up.net\">HTML5 UP"
+ },
+ {
+  "page": "lens",
+  "class": "contrast",
+  "dq": "91",
+  "via": "static",
+  "state": "visible",
+  "msg": "Text contrast 2.32:1 is below 4.5:1 (normal text, 11.7333px/400).",
+  "el": "<li data-dqid=\"91\">\u00a9 Untitled."
+ },
+ {
+  "page": "lens",
+  "class": "contrast",
+  "dq": "92",
+  "via": "static",
+  "state": "visible",
+  "msg": "Text contrast 2.32:1 is below 4.5:1 (normal text, 11.7333px/400).",
+  "el": "<li data-dqid=\"92\">Design: . HTML5 UP"
+ },
+ {
+  "page": "lens",
+  "class": "contrast",
+  "dq": "93",
+  "via": "static",
+  "state": "visible",
+  "msg": "Text contrast 2.32:1 is below 4.5:1 (normal text, 11.7333px/400).",
+  "el": "<a data-dqid=\"93\" href=\"http://html5up.net\">HTML5 UP"
+ },
+ {
+  "page": "multiverse",
+  "class": "contrast",
+  "dq": "107",
+  "via": "render",
+  "state": "visible",
+  "msg": "Text contrast 1.88:1 is below 4.5:1 (normal text, 13.2px/300; computed styles).",
+  "el": "<p> \u00a9 Unttled. Design: ."
+ },
+ {
+  "page": "multiverse",
+  "class": "contrast",
+  "dq": "108",
+  "via": "render",
+  "state": "visible",
+  "msg": "Text contrast 1.88:1 is below 4.5:1 (normal text, 13.2px/300; computed styles).",
+  "el": "<a> HTML5 UP"
+ },
+ {
+  "page": "multiverse",
+  "class": "contrast",
+  "dq": "122",
+  "via": "both",
+  "state": "visible",
+  "msg": "Text contrast 3.04:1 is below 4.5:1 (normal text, 13.2px/300).",
+  "el": "<input data-dqid=\"122\" type=\"submit\" value=\"Send\" class=\"primary\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "21",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"21\" href=\"images/fulls/01.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "26",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"26\" href=\"images/fulls/02.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "31",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"31\" href=\"images/fulls/03.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "36",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"36\" href=\"images/fulls/04.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "41",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"41\" href=\"images/fulls/05.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "46",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"46\" href=\"images/fulls/06.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "51",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"51\" href=\"images/fulls/07.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "56",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"56\" href=\"images/fulls/08.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "61",
+  "via": "static",
+  "state": "hidden",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"61\" href=\"images/fulls/09.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "66",
+  "via": "static",
+  "state": "hidden",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"66\" href=\"images/fulls/10.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "71",
+  "via": "static",
+  "state": "hidden",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"71\" href=\"images/fulls/11.jpg\" class=\"image\">"
+ },
+ {
+  "page": "multiverse",
+  "class": "control-name",
+  "dq": "76",
+  "via": "static",
+  "state": "hidden",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"76\" href=\"images/fulls/12.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "19",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"19\" href=\"images/fulls/01.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "23",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"23\" href=\"images/fulls/02.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "27",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"27\" href=\"images/fulls/03.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "31",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"31\" href=\"images/fulls/04.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "35",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"35\" href=\"images/fulls/05.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "39",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"39\" href=\"images/fulls/06.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "43",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"43\" href=\"images/fulls/07.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "47",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"47\" href=\"images/fulls/08.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "52",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"52\" href=\"images/fulls/05.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "56",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"56\" href=\"images/fulls/06.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "60",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"60\" href=\"images/fulls/07.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "64",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"64\" href=\"images/fulls/08.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "68",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"68\" href=\"images/fulls/01.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "72",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"72\" href=\"images/fulls/02.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "76",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"76\" href=\"images/fulls/03.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "80",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"80\" href=\"images/fulls/05.jpg\" class=\"image\">"
+ },
+ {
+  "page": "parallelism",
+  "class": "control-name",
+  "dq": "84",
+  "via": "static",
+  "state": "not-rendered",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"84\" href=\"images/fulls/04.jpg\" class=\"image\">"
+ },
+ {
+  "page": "spectral",
+  "class": "contrast",
+  "dq": "22",
+  "via": "static",
+  "state": "visible",
+  "msg": "Text contrast 2.63:1 is below 4.5:1 (normal text, 12.8px/400).",
+  "el": "<a data-dqid=\"22\" href=\"index.html\">Home"
+ },
+ {
+  "page": "spectral",
+  "class": "contrast",
+  "dq": "24",
+  "via": "static",
+  "state": "visible",
+  "msg": "Text contrast 2.63:1 is below 4.5:1 (normal text, 12.8px/400).",
+  "el": "<a data-dqid=\"24\" href=\"generic.html\">Generic"
+ },
+ {
+  "page": "spectral",
+  "class": "contrast",
+  "dq": "26",
+  "via": "static",
+  "state": "visible",
+  "msg": "Text contrast 2.63:1 is below 4.5:1 (normal text, 12.8px/400).",
+  "el": "<a data-dqid=\"26\" href=\"elements.html\">Elements"
+ },
+ {
+  "page": "spectral",
+  "class": "contrast",
+  "dq": "28",
+  "via": "static",
+  "state": "visible",
+  "msg": "Text contrast 2.63:1 is below 4.5:1 (normal text, 12.8px/400).",
+  "el": "<a data-dqid=\"28\" href=\"#\">Sign Up"
+ },
+ {
+  "page": "spectral",
+  "class": "contrast",
+  "dq": "30",
+  "via": "static",
+  "state": "visible",
+  "msg": "Text contrast 2.63:1 is below 4.5:1 (normal text, 12.8px/400).",
+  "el": "<a data-dqid=\"30\" href=\"#\">Log In"
+ },
+ {
+  "page": "strata",
+  "class": "control-name",
+  "dq": "30",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"30\" href=\"images/fulls/01.jpg\" class=\"image fit thumb\">"
+ },
+ {
+  "page": "strata",
+  "class": "control-name",
+  "dq": "35",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"35\" href=\"images/fulls/02.jpg\" class=\"image fit thumb\">"
+ },
+ {
+  "page": "strata",
+  "class": "control-name",
+  "dq": "40",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"40\" href=\"images/fulls/03.jpg\" class=\"image fit thumb\">"
+ },
+ {
+  "page": "strata",
+  "class": "control-name",
+  "dq": "45",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"45\" href=\"images/fulls/04.jpg\" class=\"image fit thumb\">"
+ },
+ {
+  "page": "strata",
+  "class": "control-name",
+  "dq": "50",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"50\" href=\"images/fulls/05.jpg\" class=\"image fit thumb\">"
+ },
+ {
+  "page": "strata",
+  "class": "control-name",
+  "dq": "55",
+  "via": "static",
+  "state": "visible",
+  "msg": "Link has no accessible name (icon only). Screen readers announce just \"link\".",
+  "el": "<a data-dqid=\"55\" href=\"images/fulls/06.jpg\" class=\"image fit thumb\">"
+ }
+]

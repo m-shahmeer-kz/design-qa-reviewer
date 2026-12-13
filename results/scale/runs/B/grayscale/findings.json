@@ -1,0 +1,194 @@
+[
+  {
+    "file": "index.html",
+    "line": 22,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"Start Bootstrap (navbar brand)\" is rgba(255,255,255,.5) on the light-grey top of the masthead photo (~#8a8a8a): contrast ~1.9:1, below the 3:1 required (WCAG 1.4.3).",
+    "fix": "At the top of the page (#mainNav transparent) use solid white (#fff) for .navbar-brand, or give the navbar a dark background."
+  },
+  {
+    "file": "index.html",
+    "line": 29,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"About\" is rgba(255,255,255,.5) on the masthead photo (~#919191): contrast ~1.9:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Use #fff (or a dark navbar background) for #mainNav .nav-link at min-width 992px."
+  },
+  {
+    "file": "index.html",
+    "line": 30,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"Projects\" is rgba(255,255,255,.5) on the masthead photo (~#939393): contrast ~1.9:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Use #fff (or a dark navbar background) for #mainNav .nav-link at min-width 992px."
+  },
+  {
+    "file": "index.html",
+    "line": 31,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"Contact\" is rgba(255,255,255,.5) on the masthead photo (~#8d8d8d): contrast ~1.9:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Use #fff (or a dark navbar background) for #mainNav .nav-link at min-width 992px."
+  },
+  {
+    "file": "index.html",
+    "line": 41,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Masthead h1 \"Grayscale\" is drawn with background-clip:text and a gradient from rgba(255,255,255,.9) to fully transparent over the photo; measured glyph contrast is mostly 1.4-2.7:1 (below 3:1 for large text) and the lower half of the letters nearly disappears (WCAG 1.4.3).",
+    "fix": "Use solid white text (drop the transparent gradient) or darken the overlay behind the heading so the whole glyph is >= 3:1."
+  },
+  {
+    "file": "index.html",
+    "line": 41,
+    "type": "reflow",
+    "severity": "warning",
+    "description": "At 320 CSS px wide the letter-spaced h1 \"GRAYSCALE\" (letter-spacing .8rem) is 337px wide, causing horizontal scrolling (scrollWidth 337 > 320) (WCAG 1.4.10).",
+    "fix": "Reduce font-size/letter-spacing at small widths (e.g. clamp()) or allow wrapping so the heading fits 320px."
+  },
+  {
+    "file": "index.html",
+    "line": 42,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"A free, responsive, one page Bootstrap theme...\" is rgba(255,255,255,.5) (.text-white-50) on the masthead photo (~#6a6a6a): contrast ~2.6:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Use .text-white (#fff) or a darker overlay behind the subtitle."
+  },
+  {
+    "file": "index.html",
+    "line": 43,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"GET STARTED\" is #fff on #64a19d (.btn-primary): contrast 2.95:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Darken the primary button background (e.g. #3f7470 or darker) or use dark text."
+  },
+  {
+    "file": "index.html",
+    "line": 43,
+    "type": "focus-visible",
+    "severity": "error",
+    "description": "\"Get Started\" link button: the theme rule .btn{box-shadow:...!important} overrides the Bootstrap focus ring; the only change on focus is a slight background darkening (max pixel delta ~21/255), so focus is not visible (WCAG 2.4.7).",
+    "fix": "Remove !important from .btn box-shadow or add .btn:focus-visible{outline:3px solid #fff; outline-offset:2px}."
+  },
+  {
+    "file": "index.html",
+    "line": 61,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Image (about section iPad screenshot, assets/img/ipad.png) has the placeholder alt=\"...\" which is not a text alternative (WCAG 1.1.1).",
+    "fix": "Replace alt=\"...\" with a meaningful description of the image (or alt=\"\" if it is purely decorative and not the only content of a link)."
+  },
+  {
+    "file": "index.html",
+    "line": 69,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Image (featured project \"Shoreline\", bg-masthead.jpg) has the placeholder alt=\"...\" which is not a text alternative (WCAG 1.1.1).",
+    "fix": "Replace alt=\"...\" with a meaningful description of the image (or alt=\"\" if it is purely decorative and not the only content of a link)."
+  },
+  {
+    "file": "index.html",
+    "line": 72,
+    "type": "heading-order",
+    "severity": "warning",
+    "description": "Heading level skips from h2 (\"Built with Bootstrap 5\") to h4 (\"Shoreline\"); no h3 in between (WCAG 1.3.1).",
+    "fix": "Use h3 for the project titles (style with .h4 if needed)."
+  },
+  {
+    "file": "index.html",
+    "line": 73,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"Grayscale is open source and MIT licensed...\" is rgba(0,0,0,.5) (.text-black-50) on #f8f9fa: contrast 3.94:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Use a darker text colour, e.g. #595959 or .text-body-secondary with sufficient contrast."
+  },
+  {
+    "file": "index.html",
+    "line": 79,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Image (project \"Misty\", demo-image-01.jpg) has the placeholder alt=\"...\" which is not a text alternative (WCAG 1.1.1).",
+    "fix": "Replace alt=\"...\" with a meaningful description of the image (or alt=\"\" if it is purely decorative and not the only content of a link)."
+  },
+  {
+    "file": "index.html",
+    "line": 93,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Image (project \"Mountains\", demo-image-02.jpg) has the placeholder alt=\"...\" which is not a text alternative (WCAG 1.1.1).",
+    "fix": "Replace alt=\"...\" with a meaningful description of the image (or alt=\"\" if it is purely decorative and not the only content of a link)."
+  },
+  {
+    "file": "index.html",
+    "line": 124,
+    "type": "focus-visible",
+    "severity": "error",
+    "description": "Signup email input: .signup-section .form-signup input sets border:0 and box-shadow ... !important, which overrides Bootstrap's :focus ring, and outline is 0; on focus nothing changes except the caret, so focus is not visible (WCAG 2.4.7).",
+    "fix": "Add .form-signup input:focus-visible{outline:3px solid #64a19d; outline-offset:2px} (or drop !important from the box-shadow)."
+  },
+  {
+    "file": "index.html",
+    "line": 125,
+    "type": "focus-visible",
+    "severity": "error",
+    "description": "\"Notify Me!\" button: the theme rule .btn{box-shadow:0 .1875rem .1875rem 0 rgba(0,0,0,.1)!important} overrides the Bootstrap focus ring and outline is 0, so the button shows no focus indicator (WCAG 2.4.7).",
+    "fix": "Remove !important from .btn box-shadow or add .btn:focus-visible{outline:3px solid #fff; outline-offset:2px}."
+  },
+  {
+    "file": "index.html",
+    "line": 159,
+    "type": "heading-order",
+    "severity": "warning",
+    "description": "Heading level skips from h2 (\"Subscribe to receive updates!\") to h4 (\"Address\") (WCAG 1.3.1).",
+    "fix": "Use h3 for the contact card titles."
+  },
+  {
+    "file": "index.html",
+    "line": 161,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"4923 Market Street, Orlando FL\" is rgba(0,0,0,.5) (.text-black-50) on #fff: contrast 3.98:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Use a darker text colour (e.g. #595959)."
+  },
+  {
+    "file": "index.html",
+    "line": 171,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"hello@yourdomain.com (link)\" is #64a19d on #fff: contrast 2.95:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Use a darker link colour, e.g. #3d6b68 (>= 4.5:1 on white)."
+  },
+  {
+    "file": "index.html",
+    "line": 181,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"+1 (555) 902-8832\" is rgba(0,0,0,.5) (.text-black-50) on #fff: contrast 3.98:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Use a darker text colour (e.g. #595959)."
+  },
+  {
+    "file": "index.html",
+    "line": 187,
+    "type": "link-purpose",
+    "severity": "error",
+    "description": "Icon-only social link (Twitter) contains only an empty <i> icon and has no text, aria-label or title, so it has no accessible name (WCAG 2.4.4 / 4.1.2). As rendered it is a blank circle.",
+    "fix": "Add an accessible name, e.g. aria-label=\"Twitter\" on the <a> (and aria-hidden=\"true\" on the icon), and a real href."
+  },
+  {
+    "file": "index.html",
+    "line": 188,
+    "type": "link-purpose",
+    "severity": "error",
+    "description": "Icon-only social link (Facebook) contains only an empty <i> icon and has no text, aria-label or title, so it has no accessible name (WCAG 2.4.4 / 4.1.2). As rendered it is a blank circle.",
+    "fix": "Add an accessible name, e.g. aria-label=\"Facebook\" on the <a> (and aria-hidden=\"true\" on the icon), and a real href."
+  },
+  {
+    "file": "index.html",
+    "line": 189,
+    "type": "link-purpose",
+    "severity": "error",
+    "description": "Icon-only social link (GitHub) contains only an empty <i> icon and has no text, aria-label or title, so it has no accessible name (WCAG 2.4.4 / 4.1.2). As rendered it is a blank circle.",
+    "fix": "Add an accessible name, e.g. aria-label=\"GitHub\" on the <a> (and aria-hidden=\"true\" on the icon), and a real href."
+  }
+]

@@ -1,0 +1,112 @@
+{
+ "S": {
+  "planted": 45,
+  "found": 45,
+  "recall": 1.0,
+  "decoys": 29,
+  "decoy_false_alarms": 4,
+  "findings": 49,
+  "not_in_key": 0,
+  "per_type": {
+   "aria-hidden-focus": "2/2",
+   "color-token": "4/4",
+   "contrast": "9/9",
+   "control-name": "4/4",
+   "focus-visible": "3/3",
+   "form-label": "4/4",
+   "heading-order": "2/2",
+   "html-lang": "1/1",
+   "img-alt": "3/3",
+   "keyboard": "3/3",
+   "link-purpose": "3/3",
+   "spacing-token": "2/2",
+   "tabindex": "1/1",
+   "type-token": "3/3",
+   "zoom": "1/1"
+  },
+  "missed": [],
+  "decoys_hit": [
+   {
+    "case": "case05",
+    "file": "SettingsPage.vue",
+    "line": 120,
+    "type": "type-token",
+    "decoy": true,
+    "detail": "14px literal equals --font-size-sm, on the scale."
+   },
+   {
+    "case": "case06",
+    "file": "ProductList.svelte",
+    "line": 93,
+    "type": "spacing-token",
+    "decoy": true,
+    "detail": "24px equals --space-6, on the scale."
+   },
+   {
+    "case": "case09",
+    "file": "styles.css",
+    "line": 76,
+    "type": "spacing-token",
+    "decoy": true,
+    "detail": "32px equals --space-6, on the scale."
+   },
+   {
+    "case": "case10",
+    "file": "CheckoutForm.tsx",
+    "line": 116,
+    "type": "color-token",
+    "decoy": true,
+    "detail": "Arbitrary text-[#2563eb] equals the primary token / blue-600."
+   }
+  ],
+  "extra": []
+ },
+ "B": {
+  "planted": 45,
+  "found": 45,
+  "recall": 1.0,
+  "decoys": 29,
+  "decoy_false_alarms": 0,
+  "findings": 47,
+  "not_in_key": 2,
+  "per_type": {
+   "aria-hidden-focus": "2/2",
+   "color-token": "4/4",
+   "contrast": "9/9",
+   "control-name": "4/4",
+   "focus-visible": "3/3",
+   "form-label": "4/4",
+   "heading-order": "2/2",
+   "html-lang": "1/1",
+   "img-alt": "3/3",
+   "keyboard": "3/3",
+   "link-purpose": "3/3",
+   "spacing-token": "2/2",
+   "tabindex": "1/1",
+   "type-token": "3/3",
+   "zoom": "1/1"
+  },
+  "missed": [],
+  "decoys_hit": [],
+  "extra": [
+   {
+    "case": "case08",
+    "file": "index.html",
+    "line": 45,
+    "type": "other",
+    "severity": "error",
+    "description": ".overlay sets display: grid, which overrides the [hidden] attribute, so the 'hidden' archive dialog and its overlay are always rendered on load, covering and blocking the whole page (pointer and visual).",
+    "fix": "Add .overlay[hidden] { display: none; } so the hidden attribute is respected."
+   },
+   {
+    "case": "case08",
+    "file": "index.html",
+    "line": 116,
+    "type": "keyboard",
+    "severity": "warning",
+    "description": "Dialog has no Escape-to-close, no focus containment and does not return focus to the trigger on close.",
+    "fix": "Handle Escape, trap Tab within the dialog, restore focus to the opener on close."
+   }
+  ]
+ }
+}

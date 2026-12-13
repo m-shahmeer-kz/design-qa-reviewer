@@ -1,0 +1,34 @@
+[
+  {
+    "file": "index.html",
+    "line": 68,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Icon-only social link (<a class=\"btn btn-dark\" href=\"#!\"> with only <i class=\"fab ...\">) has no accessible name; screen readers announce just \"link\" (WCAG 4.1.2 / 2.4.4).",
+    "fix": "Add aria-label=\"Twitter\" to the <a> and aria-hidden=\"true\" to the <i> icon."
+  },
+  {
+    "file": "index.html",
+    "line": 69,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Icon-only social link (<a class=\"btn btn-dark\" href=\"#!\"> with only <i class=\"fab ...\">) has no accessible name; screen readers announce just \"link\" (WCAG 4.1.2 / 2.4.4).",
+    "fix": "Add aria-label=\"Facebook\" to the <a> and aria-hidden=\"true\" to the <i> icon."
+  },
+  {
+    "file": "index.html",
+    "line": 70,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Icon-only social link (<a class=\"btn btn-dark\" href=\"#!\"> with only <i class=\"fab ...\">) has no accessible name; screen readers announce just \"link\" (WCAG 4.1.2 / 2.4.4).",
+    "fix": "Add aria-label=\"Instagram\" to the <a> and aria-hidden=\"true\" to the <i> icon."
+  },
+  {
+    "file": "index.html",
+    "line": 21,
+    "type": "other",
+    "severity": "error",
+    "description": "Background <video autoplay loop muted> plays continuously (>5 s) next to the page content with no pause/stop control (WCAG 2.2.2 Pause, Stop, Hide).",
+    "fix": "Add a visible pause/play button that toggles video.pause()/play(), or do not autoplay (or stop after 5 s); respect prefers-reduced-motion."
+  }
+]

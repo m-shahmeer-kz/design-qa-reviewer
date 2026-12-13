@@ -1,0 +1,98 @@
+[
+  {
+    "file": "index.html",
+    "line": 51,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"Launch your mobile app landing page faster...\" is #6c757d (.text-muted) on #f8f9fa: contrast 4.45:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Use a darker grey such as #5c636a (>= 4.5:1 on #f8f9fa)."
+  },
+  {
+    "file": "index.html",
+    "line": 53,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Image \"Get it on Google Play\" badge inside a link (the link's only content, so the link name is \"...\") has the placeholder alt=\"...\" which is not a text alternative (WCAG 1.1.1).",
+    "fix": "Replace alt=\"...\" with a meaningful description of the image (or alt=\"\" if it is purely decorative and not the only content of a link)."
+  },
+  {
+    "file": "index.html",
+    "line": 54,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Image \"Download on the App Store\" badge inside a link (the link's only content, so the link name is \"...\") has the placeholder alt=\"...\" which is not a text alternative (WCAG 1.1.1).",
+    "fix": "Replace alt=\"...\" with a meaningful description of the image (or alt=\"\" if it is purely decorative and not the only content of a link)."
+  },
+  {
+    "file": "index.html",
+    "line": 80,
+    "type": "other",
+    "severity": "warning",
+    "description": "Masthead device-mockup <video> (demo-screen.mp4) autoplays and loops indefinitely (>5 s) with no control to pause or stop it (WCAG 2.2.2 Pause, Stop, Hide).",
+    "fix": "Add a visible pause/stop button (or controls), or do not autoplay/loop; honour prefers-reduced-motion."
+  },
+  {
+    "file": "index.html",
+    "line": 95,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Image TNW logo (testimonial source) has the placeholder alt=\"...\" which is not a text alternative (WCAG 1.1.1).",
+    "fix": "Replace alt=\"...\" with a meaningful description of the image (or alt=\"\" if it is purely decorative and not the only content of a link)."
+  },
+  {
+    "file": "index.html",
+    "line": 111,
+    "type": "heading-order",
+    "severity": "warning",
+    "description": "Heading level skips from h1 (\"Showcase your app beautifully.\") to h3 (\"Device Mockups\"); the quote in between is a div.h2, not a heading (WCAG 1.3.1).",
+    "fix": "Use h2 for the feature titles (or add an h2 for the Features section)."
+  },
+  {
+    "file": "index.html",
+    "line": 166,
+    "type": "other",
+    "severity": "warning",
+    "description": "Features device-mockup <video> (demo-screen.mp4) autoplays and loops indefinitely (>5 s) with no control to pause or stop it (WCAG 2.2.2 Pause, Stop, Hide).",
+    "fix": "Add a visible pause/stop button (or controls), or do not autoplay/loop; honour prefers-reduced-motion."
+  },
+  {
+    "file": "index.html",
+    "line": 181,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"This section is perfect for featuring some information...\" is #6c757d (.text-muted) on #f8f9fa: contrast 4.45:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Use a darker grey such as #5c636a."
+  },
+  {
+    "file": "index.html",
+    "line": 184,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Image (rounded portrait image in the \"Enter a new age\" section) has the placeholder alt=\"...\" which is not a text alternative (WCAG 1.1.1).",
+    "fix": "Replace alt=\"...\" with a meaningful description of the image (or alt=\"\" if it is purely decorative and not the only content of a link)."
+  },
+  {
+    "file": "index.html",
+    "line": 198,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Text \"Download for free\" is #f8f9fa (.btn-outline-light) on the CTA background as rendered (#7f7f7f: rgba(0,0,0,.5) overlay; the remote background image does not load): contrast 3.80:1, below the 4.5:1 required (WCAG 1.4.3).",
+    "fix": "Darken the CTA overlay (e.g. rgba(0,0,0,.65)) or give the button a solid dark background."
+  },
+  {
+    "file": "index.html",
+    "line": 207,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Image \"Get it on Google Play\" badge inside a link (link name is \"...\") has the placeholder alt=\"...\" which is not a text alternative (WCAG 1.1.1).",
+    "fix": "Replace alt=\"...\" with a meaningful description of the image (or alt=\"\" if it is purely decorative and not the only content of a link)."
+  },
+  {
+    "file": "index.html",
+    "line": 208,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Image \"Download on the App Store\" badge inside a link (link name is \"...\") has the placeholder alt=\"...\" which is not a text alternative (WCAG 1.1.1).",
+    "fix": "Replace alt=\"...\" with a meaningful description of the image (or alt=\"\" if it is purely decorative and not the only content of a link)."
+  }
+]

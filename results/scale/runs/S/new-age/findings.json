@@ -1,0 +1,98 @@
+[
+  {
+    "file": "index.html",
+    "line": 51,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Masthead lead p.text-muted (#6c757d on #f8f9fa, 20px normal weight) = 4.45:1 (needs 4.5:1, WCAG 1.4.3).",
+    "fix": "Use a darker muted colour, e.g. #636c74 or #5c636a, for .text-muted on light backgrounds."
+  },
+  {
+    "file": "index.html",
+    "line": 181,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Lead p.text-muted in the .bg-light section (#6c757d on #f8f9fa, 20px) = 4.45:1 (needs 4.5:1, WCAG 1.4.3).",
+    "fix": "Use a darker muted colour, e.g. #5c636a."
+  },
+  {
+    "file": "index.html",
+    "line": 198,
+    "type": "contrast",
+    "severity": "error",
+    "description": "\"Download for free\" btn-outline-light (#f8f9fa, 16px) over section.cta: the background photo is a remote image that does not load, so the text sits on the rgba(0,0,0,.5) overlay over white (#7f7f7f) = 3.8:1 (needs 4.5:1, WCAG 1.4.3).",
+    "fix": "Give section.cta a dark background-color fallback (e.g. #1a1a1a) under the image and/or raise the overlay to rgba(0,0,0,.65+); host the image locally."
+  },
+  {
+    "file": "index.html",
+    "line": 53,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "App-store badge image is the only content of its link but has alt=\"...\"; the link is announced as \"...\" (WCAG 1.1.1, 2.4.4, 4.1.2).",
+    "fix": "Set alt=\"Get it on Google Play\"."
+  },
+  {
+    "file": "index.html",
+    "line": 54,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "App-store badge image is the only content of its link but has alt=\"...\"; the link is announced as \"...\" (WCAG 1.1.1, 2.4.4, 4.1.2).",
+    "fix": "Set alt=\"Download on the App Store\"."
+  },
+  {
+    "file": "index.html",
+    "line": 207,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "App-store badge image is the only content of its link but has alt=\"...\"; the link is announced as \"...\" (WCAG 1.1.1, 2.4.4, 4.1.2).",
+    "fix": "Set alt=\"Get it on Google Play\"."
+  },
+  {
+    "file": "index.html",
+    "line": 208,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "App-store badge image is the only content of its link but has alt=\"...\"; the link is announced as \"...\" (WCAG 1.1.1, 2.4.4, 4.1.2).",
+    "fix": "Set alt=\"Download on the App Store\"."
+  },
+  {
+    "file": "index.html",
+    "line": 95,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "TNW logo crediting the testimonial has alt=\"...\" (WCAG 1.1.1).",
+    "fix": "Set alt=\"The Next Web\" (source of the quote)."
+  },
+  {
+    "file": "index.html",
+    "line": 184,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Content image (rounded photo) has alt=\"...\" placeholder; the image is also remote and fails to load, so \"...\" is what is shown/announced (WCAG 1.1.1).",
+    "fix": "Describe the photo (alt=\"<what it shows>\"), or alt=\"\" if decorative; host the image locally."
+  },
+  {
+    "file": "index.html",
+    "line": 111,
+    "type": "heading-order",
+    "severity": "warning",
+    "description": "First h3 \"Device Mockups\" follows h1 with no h2 in between (the quote uses div.h2), heading level skips h1 -> h3 (WCAG 1.3.1).",
+    "fix": "Add an h2 for the features section (can be visually hidden) or make the feature titles h2."
+  },
+  {
+    "file": "index.html",
+    "line": 80,
+    "type": "other",
+    "severity": "error",
+    "description": "Masthead device-mockup <video autoplay loop muted> runs continuously next to other content with no pause control (WCAG 2.2.2 Pause, Stop, Hide).",
+    "fix": "Add controls or a pause button, or stop autoplay/looping; respect prefers-reduced-motion."
+  },
+  {
+    "file": "index.html",
+    "line": 166,
+    "type": "other",
+    "severity": "error",
+    "description": "Features device-mockup <video autoplay loop muted> runs continuously next to other content with no pause control (WCAG 2.2.2 Pause, Stop, Hide).",
+    "fix": "Add controls or a pause button, or stop autoplay/looping; respect prefers-reduced-motion."
+  }
+]

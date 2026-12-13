@@ -1,0 +1,594 @@
+[
+  {
+    "case": "case01",
+    "file": "Hero.jsx",
+    "line": 15,
+    "type": "color-token",
+    "decoy": false,
+    "detail": "Arbitrary bg-[#6b5b95] on the 'New' pill is not a Tailwind default palette colour (nearest palette colours are far off, deltaE76 > 20)."
+  },
+  {
+    "case": "case01",
+    "file": "Hero.jsx",
+    "line": 37,
+    "type": "contrast",
+    "decoy": false,
+    "detail": "12px helper text 'No credit card required' text-gray-400 on bg-white: #9ca3af on #ffffff = 2.54:1 (normal text, AA needs 4.5:1) -> fails"
+  },
+  {
+    "case": "case01",
+    "file": "Hero.jsx",
+    "line": 42,
+    "type": "img-alt",
+    "decoy": false,
+    "detail": "Product dashboard screenshot <img> has no alt attribute; it is the main meaningful hero image."
+  },
+  {
+    "case": "case01",
+    "file": "Features.jsx",
+    "line": 47,
+    "type": "link-purpose",
+    "decoy": false,
+    "detail": "Each feature card link's whole text is 'Read more' with no aria-label or other accessible name."
+  },
+  {
+    "case": "case01",
+    "file": "Hero.jsx",
+    "line": 21,
+    "type": "contrast",
+    "decoy": true,
+    "detail": "Body copy text-gray-600 on white passes: #4b5563 on #ffffff = 7.56:1 (normal text, AA needs 4.5:1) -> passes"
+  },
+  {
+    "case": "case01",
+    "file": "Hero.jsx",
+    "line": 8,
+    "type": "img-alt",
+    "decoy": true,
+    "detail": "Decorative background pattern with alt=\"\" is correct."
+  },
+  {
+    "case": "case01",
+    "file": "Hero.jsx",
+    "line": 29,
+    "type": "focus-visible",
+    "decoy": true,
+    "detail": "outline-none is replaced by focus-visible:ring-2 ring-offset-2."
+  },
+  {
+    "case": "case02",
+    "file": "index.html",
+    "line": 5,
+    "type": "zoom",
+    "decoy": false,
+    "detail": "Viewport meta has maximum-scale=1 and user-scalable=no, disabling pinch zoom."
+  },
+  {
+    "case": "case02",
+    "file": "index.html",
+    "line": 19,
+    "type": "heading-order",
+    "decoy": false,
+    "detail": "Page goes h1 -> h3 (plan names) with no h2; heading level skipped."
+  },
+  {
+    "case": "case02",
+    "file": "styles.css",
+    "line": 93,
+    "type": "contrast",
+    "decoy": false,
+    "detail": ".badge 'Most popular': white 12px/600 text on background var(--color-accent): #ffffff on #f59e0b = 2.15:1 (normal text, AA needs 4.5:1) -> fails"
+  },
+  {
+    "case": "case02",
+    "file": "styles.css",
+    "line": 71,
+    "type": "spacing-token",
+    "decoy": false,
+    "detail": ".plan-card padding 22px is not on the spacing scale (4/8/12/16/24/32/48/64)."
+  },
+  {
+    "case": "case02",
+    "file": "styles.css",
+    "line": 106,
+    "type": "type-token",
+    "decoy": false,
+    "detail": ".price-note font-size 15px is not on the type scale (12/14/16/20/24/32/48)."
+  },
+  {
+    "case": "case02",
+    "file": "styles.css",
+    "line": 107,
+    "type": "contrast",
+    "decoy": true,
+    "detail": ".price-note muted grey on white card passes: #5f6b7a on #ffffff = 5.43:1 (normal text, AA needs 4.5:1) -> passes"
+  },
+  {
+    "case": "case02",
+    "file": "styles.css",
+    "line": 127,
+    "type": "color-token",
+    "decoy": true,
+    "detail": ".btn color #ffffff is the exact value of --color-surface (white on primary #1e40af also passes, 8.72:1)."
+  },
+  {
+    "case": "case03",
+    "file": "SignupForm.tsx",
+    "line": 59,
+    "type": "form-label",
+    "decoy": false,
+    "detail": "Work email <input> has only a visual <p> above it; no <label>, aria-label/labelledby, title or placeholder."
+  },
+  {
+    "case": "case03",
+    "file": "SignupForm.tsx",
+    "line": 94,
+    "type": "form-label",
+    "decoy": false,
+    "detail": "Country <select> has a sibling <span> but no associated label, aria-label/labelledby or title."
+  },
+  {
+    "case": "case03",
+    "file": "SignupForm.tsx",
+    "line": 79,
+    "type": "focus-visible",
+    "decoy": false,
+    "detail": "Password input uses focus:outline-none with no ring/border/focus-visible replacement."
+  },
+  {
+    "case": "case03",
+    "file": "SignupForm.tsx",
+    "line": 119,
+    "type": "contrast",
+    "decoy": false,
+    "detail": "'Create account' button: white 14px semibold text on bg-emerald-500: #ffffff on #10b981 = 2.54:1 (normal text, AA needs 4.5:1) -> fails"
+  },
+  {
+    "case": "case03",
+    "file": "SignupForm.tsx",
+    "line": 108,
+    "type": "form-label",
+    "decoy": true,
+    "detail": "Terms checkbox is wrapped in a <label> with text."
+  },
+  {
+    "case": "case03",
+    "file": "SignupForm.tsx",
+    "line": 35,
+    "type": "contrast",
+    "decoy": true,
+    "detail": "text-gray-500 on white passes (barely): #6b7280 on #ffffff = 4.83:1 (normal text, AA needs 4.5:1) -> passes"
+  },
+  {
+    "case": "case04",
+    "file": "index.html",
+    "line": 2,
+    "type": "html-lang",
+    "decoy": false,
+    "detail": "Full HTML document's <html> element has no lang attribute."
+  },
+  {
+    "case": "case04",
+    "file": "index.html",
+    "line": 25,
+    "type": "keyboard",
+    "decoy": false,
+    "detail": "Revenue card <div> has onclick but no role, tabindex or key handler."
+  },
+  {
+    "case": "case04",
+    "file": "styles.css",
+    "line": 96,
+    "type": "contrast",
+    "decoy": false,
+    "detail": ".card-label (14px/500, h2 card titles) var(--color-subtle) on white card: #a0aec0 on #ffffff = 2.26:1 (normal text, AA needs 4.5:1) -> fails"
+  },
+  {
+    "case": "case04",
+    "file": "styles.css",
+    "line": 118,
+    "type": "color-token",
+    "decoy": false,
+    "detail": ".trend-down uses #c2410c, not a token (nearest token danger #b91c1c, deltaE76 ~16). Contrast itself passes (5.18:1)."
+  },
+  {
+    "case": "case04",
+    "file": "index.html",
+    "line": 34,
+    "type": "keyboard",
+    "decoy": true,
+    "detail": "Customers card div has role=button, tabindex=0 and onkeydown Enter/Space handler."
+  },
+  {
+    "case": "case04",
+    "file": "index.html",
+    "line": 16,
+    "type": "aria-hidden-focus",
+    "decoy": true,
+    "detail": "aria-hidden only on the decorative svg inside the labelled Export button."
+  },
+  {
+    "case": "case04",
+    "file": "styles.css",
+    "line": 63,
+    "type": "contrast",
+    "decoy": true,
+    "detail": ".export-btn white text on var(--color-primary): #ffffff on #1d4ed8 = 6.7:1 (normal text, AA needs 4.5:1) -> passes"
+  },
+  {
+    "case": "case05",
+    "file": "SettingsPage.vue",
+    "line": 29,
+    "type": "keyboard",
+    "decoy": false,
+    "detail": "Tab <li> elements use @click with no role, tabindex or key handler."
+  },
+  {
+    "case": "case05",
+    "file": "SettingsPage.vue",
+    "line": 43,
+    "type": "form-label",
+    "decoy": false,
+    "detail": "Display name input: visual <span> not associated; no id/label, aria-label, title or placeholder."
+  },
+  {
+    "case": "case05",
+    "file": "SettingsPage.vue",
+    "line": 63,
+    "type": "control-name",
+    "decoy": false,
+    "detail": "Revoke-session button contains only an svg, no aria-label/title/text."
+  },
+  {
+    "case": "case05",
+    "file": "SettingsPage.vue",
+    "line": 77,
+    "type": "aria-hidden-focus",
+    "decoy": false,
+    "detail": "Visible 'Delete account' section has aria-hidden=\"true\" yet contains a focusable button."
+  },
+  {
+    "case": "case05",
+    "file": "SettingsPage.vue",
+    "line": 132,
+    "type": "type-token",
+    "decoy": false,
+    "detail": ".section-hint font-size 13px not on the type scale (14/16/20/28)."
+  },
+  {
+    "case": "case05",
+    "file": "SettingsPage.vue",
+    "line": 70,
+    "type": "control-name",
+    "decoy": true,
+    "detail": "Icon button has aria-label; svg is aria-hidden."
+  },
+  {
+    "case": "case05",
+    "file": "SettingsPage.vue",
+    "line": 142,
+    "type": "focus-visible",
+    "decoy": true,
+    "detail": ".save-btn outline:none is replaced by a .save-btn:focus-visible box-shadow ring."
+  },
+  {
+    "case": "case05",
+    "file": "SettingsPage.vue",
+    "line": 120,
+    "type": "type-token",
+    "decoy": true,
+    "detail": "14px literal equals --font-size-sm, on the scale."
+  },
+  {
+    "case": "case06",
+    "file": "ProductCard.svelte",
+    "line": 14,
+    "type": "img-alt",
+    "decoy": false,
+    "detail": "Product photo <img> has no alt attribute."
+  },
+  {
+    "case": "case06",
+    "file": "ProductCard.svelte",
+    "line": 15,
+    "type": "control-name",
+    "decoy": false,
+    "detail": "Wishlist button contains only a heart svg; no accessible name."
+  },
+  {
+    "case": "case06",
+    "file": "ProductCard.svelte",
+    "line": 47,
+    "type": "link-purpose",
+    "decoy": false,
+    "detail": "Link whole text is 'More' with no other accessible name."
+  },
+  {
+    "case": "case06",
+    "file": "ProductCard.svelte",
+    "line": 111,
+    "type": "contrast",
+    "decoy": false,
+    "detail": ".sale price (16px/600) var(--color-sale) on white card: #f87171 on #ffffff = 2.77:1 (normal text, AA needs 4.5:1) -> fails"
+  },
+  {
+    "case": "case06",
+    "file": "ProductCard.svelte",
+    "line": 128,
+    "type": "contrast",
+    "decoy": true,
+    "detail": "'Add to cart' white text on var(--color-brand): #ffffff on #047857 = 5.48:1 (normal text, AA needs 4.5:1) -> passes"
+  },
+  {
+    "case": "case06",
+    "file": "ProductList.svelte",
+    "line": 42,
+    "type": "img-alt",
+    "decoy": true,
+    "detail": "Decorative wave divider with alt=\"\" is correct."
+  },
+  {
+    "case": "case06",
+    "file": "ProductList.svelte",
+    "line": 55,
+    "type": "link-purpose",
+    "decoy": true,
+    "detail": "Descriptive link text."
+  },
+  {
+    "case": "case06",
+    "file": "ProductList.svelte",
+    "line": 93,
+    "type": "spacing-token",
+    "decoy": true,
+    "detail": "24px equals --space-6, on the scale."
+  },
+  {
+    "case": "case07",
+    "file": "Navbar.tsx",
+    "line": 19,
+    "type": "aria-hidden-focus",
+    "decoy": false,
+    "detail": "Announcement banner container is aria-hidden=\"true\" but contains the focusable Dismiss button."
+  },
+  {
+    "case": "case07",
+    "file": "Navbar.tsx",
+    "line": 52,
+    "type": "contrast",
+    "decoy": false,
+    "detail": "Inactive nav links text-indigo-300 (14px) on bg-indigo-600 nav: #a5b4fc on #4f46e5 = 3.15:1 (normal text, AA needs 4.5:1) -> fails"
+  },
+  {
+    "case": "case07",
+    "file": "Navbar.tsx",
+    "line": 78,
+    "type": "spacing-token",
+    "decoy": false,
+    "detail": "Arbitrary px-[13px] is off the Tailwind spacing scale (12px=px-3, 14px=px-3.5)."
+  },
+  {
+    "case": "case07",
+    "file": "Navbar.tsx",
+    "line": 83,
+    "type": "control-name",
+    "decoy": false,
+    "detail": "Mobile menu toggle button contains only Bars3Icon/XMarkIcon; no sr-only text or aria-label."
+  },
+  {
+    "case": "case07",
+    "file": "MobileMenu.tsx",
+    "line": 19,
+    "type": "focus-visible",
+    "decoy": false,
+    "detail": "Mobile menu links use focus:outline-none with no ring or other focus style."
+  },
+  {
+    "case": "case07",
+    "file": "Navbar.tsx",
+    "line": 71,
+    "type": "control-name",
+    "decoy": true,
+    "detail": "Icon button has aria-label; BellIcon is aria-hidden."
+  },
+  {
+    "case": "case07",
+    "file": "Navbar.tsx",
+    "line": 69,
+    "type": "focus-visible",
+    "decoy": true,
+    "detail": "Search input replaces outline with focus-visible ring."
+  },
+  {
+    "case": "case08",
+    "file": "index.html",
+    "line": 130,
+    "type": "tabindex",
+    "decoy": false,
+    "detail": "Archive button has positive tabindex=\"2\"."
+  },
+  {
+    "case": "case08",
+    "file": "index.html",
+    "line": 117,
+    "type": "control-name",
+    "decoy": false,
+    "detail": "Dialog close button contains only an svg; no aria-label/title/text."
+  },
+  {
+    "case": "case08",
+    "file": "index.html",
+    "line": 77,
+    "type": "focus-visible",
+    "decoy": false,
+    "detail": ".modal-close:focus outline:none with no :focus-visible or other replacement for the close button."
+  },
+  {
+    "case": "case08",
+    "file": "index.html",
+    "line": 64,
+    "type": "contrast",
+    "decoy": false,
+    "detail": ".modal-hint 14px var(--color-faint) on white modal: #a3a3a3 on #ffffff = 2.52:1 (normal text, AA needs 4.5:1) -> fails"
+  },
+  {
+    "case": "case08",
+    "file": "index.html",
+    "line": 116,
+    "type": "tabindex",
+    "decoy": true,
+    "detail": "tabindex=-1 on the dialog container for programmatic focus is fine."
+  },
+  {
+    "case": "case08",
+    "file": "index.html",
+    "line": 91,
+    "type": "focus-visible",
+    "decoy": true,
+    "detail": ".btn outline removed on :focus but .btn:focus-visible restores a 2px outline."
+  },
+  {
+    "case": "case08",
+    "file": "index.html",
+    "line": 101,
+    "type": "contrast",
+    "decoy": true,
+    "detail": ".btn-danger white 14px/600 on var(--color-danger): #ffffff on #e11d48 = 4.7:1 (normal text, AA needs 4.5:1) -> passes"
+  },
+  {
+    "case": "case08",
+    "file": "index.html",
+    "line": 5,
+    "type": "zoom",
+    "decoy": true,
+    "detail": "Viewport meta allows zoom."
+  },
+  {
+    "case": "case09",
+    "file": "index.html",
+    "line": 32,
+    "type": "heading-order",
+    "decoy": false,
+    "detail": "Article goes h1 -> h3 ('Why we left our PaaS'); h2 skipped."
+  },
+  {
+    "case": "case09",
+    "file": "index.html",
+    "line": 42,
+    "type": "link-purpose",
+    "decoy": false,
+    "detail": "Link whole text is 'click here'."
+  },
+  {
+    "case": "case09",
+    "file": "index.html",
+    "line": 46,
+    "type": "img-alt",
+    "decoy": false,
+    "detail": "Chart image in figure has no alt attribute (figcaption does not replace it)."
+  },
+  {
+    "case": "case09",
+    "file": "styles.css",
+    "line": 79,
+    "type": "contrast",
+    "decoy": false,
+    "detail": ".byline 14px var(--color-meta) on page var(--color-paper): #9aa1ab on #fafafa = 2.5:1 (normal text, AA needs 4.5:1) -> fails"
+  },
+  {
+    "case": "case09",
+    "file": "styles.css",
+    "line": 121,
+    "type": "color-token",
+    "decoy": false,
+    "detail": "blockquote border colour #6c5ce7 is not a token (nearest token #1d4ed8, deltaE76 ~12)."
+  },
+  {
+    "case": "case09",
+    "file": "styles.css",
+    "line": 69,
+    "type": "contrast",
+    "decoy": true,
+    "detail": ".dek 24px (large text) var(--color-soft) on paper; passes 3:1 large-text threshold: #7c8590 on #fafafa = 3.58:1 (large text, AA needs 3.0:1) -> passes"
+  },
+  {
+    "case": "case09",
+    "file": "index.html",
+    "line": 22,
+    "type": "img-alt",
+    "decoy": true,
+    "detail": "Author avatar next to the author's name; alt=\"\" is appropriate."
+  },
+  {
+    "case": "case09",
+    "file": "styles.css",
+    "line": 76,
+    "type": "spacing-token",
+    "decoy": true,
+    "detail": "32px equals --space-6, on the scale."
+  },
+  {
+    "case": "case10",
+    "file": "CheckoutForm.tsx",
+    "line": 30,
+    "type": "contrast",
+    "decoy": false,
+    "detail": "12px receipt helper text text-gray-400 (token text-subtle) on white: #9ca3af on #ffffff = 2.54:1 (normal text, AA needs 4.5:1) -> fails"
+  },
+  {
+    "case": "case10",
+    "file": "CheckoutForm.tsx",
+    "line": 50,
+    "type": "form-label",
+    "decoy": false,
+    "detail": "CVC input has only a placeholder; no label, aria-label/labelledby or title."
+  },
+  {
+    "case": "case10",
+    "file": "CheckoutForm.tsx",
+    "line": 65,
+    "type": "keyboard",
+    "decoy": false,
+    "detail": "'Apply' promo <span> has onClick but no role, tabIndex or key handler."
+  },
+  {
+    "case": "case10",
+    "file": "CheckoutForm.tsx",
+    "line": 76,
+    "type": "color-token",
+    "decoy": false,
+    "detail": "Pay button arbitrary bg-[#6c4ab6] is not in tokens.json nor the Tailwind palette (primary is #2563eb). White text passes contrast (6.38:1)."
+  },
+  {
+    "case": "case10",
+    "file": "CheckoutForm.tsx",
+    "line": 110,
+    "type": "type-token",
+    "decoy": false,
+    "detail": "Order summary text-[15px] is not on the type scale (12/14/16/18/20/24)."
+  },
+  {
+    "case": "case10",
+    "file": "CheckoutForm.tsx",
+    "line": 116,
+    "type": "color-token",
+    "decoy": true,
+    "detail": "Arbitrary text-[#2563eb] equals the primary token / blue-600."
+  },
+  {
+    "case": "case10",
+    "file": "CheckoutForm.tsx",
+    "line": 98,
+    "type": "control-name",
+    "decoy": true,
+    "detail": "Trash icon button has aria-label; icon aria-hidden."
+  },
+  {
+    "case": "case10",
+    "file": "CheckoutForm.tsx",
+    "line": 39,
+    "type": "form-label",
+    "decoy": true,
+    "detail": "Card number input has an sr-only <label htmlFor>."
+  }
+]

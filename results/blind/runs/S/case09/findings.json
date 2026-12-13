@@ -1,0 +1,50 @@
+[
+  {
+    "file": "styles.css",
+    "line": 79,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Byline text uses --color-meta #9aa1ab on #fafafa: 2.50:1, needs 4.5:1 (14px).",
+    "fix": "Use color: var(--color-body) or darken the meta colour to #6d747d (4.53:1)."
+  },
+  {
+    "file": "index.html",
+    "line": 46,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Cost chart image has no alt; the figcaption only names the chart, not what it shows.",
+    "fix": "Add alt summarising the data (TODO: author to confirm figures), e.g. 'Line chart of monthly infrastructure spend in 2025 falling by about 62% over the year'."
+  },
+  {
+    "file": "index.html",
+    "line": 32,
+    "type": "heading-order",
+    "severity": "warning",
+    "description": "First section heading is h3 directly after h1 (skips h2); the other sections use h2.",
+    "fix": "Change to <h2>."
+  },
+  {
+    "file": "index.html",
+    "line": 42,
+    "type": "link-purpose",
+    "severity": "warning",
+    "description": "Link text 'click here' does not describe the destination.",
+    "fix": "Link the descriptive text: '<a>infrastructure inventory template</a>'."
+  },
+  {
+    "file": "styles.css",
+    "line": 121,
+    "type": "color-token",
+    "severity": "warning",
+    "description": "Blockquote border uses raw #6c5ce7, a purple that is not in the palette.",
+    "fix": "Use a token, e.g. border-left: 4px solid var(--color-link)."
+  },
+  {
+    "file": "styles.css",
+    "line": 76,
+    "type": "spacing-token",
+    "severity": "warning",
+    "description": "Byline margin-bottom hard-codes 32px instead of the spacing token.",
+    "fix": "Use margin-bottom: var(--space-6)."
+  }
+]

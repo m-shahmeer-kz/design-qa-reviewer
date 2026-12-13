@@ -1,0 +1,42 @@
+[
+  {
+    "file": "index.html",
+    "line": 32,
+    "type": "heading-order",
+    "severity": "error",
+    "description": "First section heading is h3 directly after h1 (skips h2); sibling sections use h2.",
+    "fix": "Use <h2>."
+  },
+  {
+    "file": "index.html",
+    "line": 42,
+    "type": "link-purpose",
+    "severity": "warning",
+    "description": "Link text 'click here' does not describe its destination.",
+    "fix": "Link descriptive text, e.g. 'infrastructure inventory template'."
+  },
+  {
+    "file": "index.html",
+    "line": 46,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Chart image has no alt attribute; the caption does not convey the data/trend.",
+    "fix": "Add alt text summarising the chart's key takeaway."
+  },
+  {
+    "file": "styles.css",
+    "line": 79,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Byline uses --color-meta #9aa1ab on #fafafa: 2.5:1 at 14px.",
+    "fix": "Darken --color-meta to #5b6470 (5.75:1)."
+  },
+  {
+    "file": "styles.css",
+    "line": 121,
+    "type": "color-token",
+    "severity": "warning",
+    "description": "Blockquote border uses hard-coded #6c5ce7, not a palette token.",
+    "fix": "Use a token, e.g. var(--color-link)."
+  }
+]

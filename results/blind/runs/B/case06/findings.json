@@ -1,0 +1,34 @@
+[
+  {
+    "file": "ProductCard.svelte",
+    "line": 14,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Product thumbnail <img> has no alt attribute.",
+    "fix": "Add alt={product.name} (or a dedicated image description)."
+  },
+  {
+    "file": "ProductCard.svelte",
+    "line": 15,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Wishlist (heart) icon button has no accessible name or state.",
+    "fix": "Add aria-label={`Save ${product.name}`}, aria-pressed={saved}, aria-hidden on the svg."
+  },
+  {
+    "file": "ProductCard.svelte",
+    "line": 47,
+    "type": "link-purpose",
+    "severity": "warning",
+    "description": "'More' link text is ambiguous and repeated for every product card.",
+    "fix": "Add hidden context: More<span class=\"sr-only\"> details about {product.name}</span>."
+  },
+  {
+    "file": "ProductCard.svelte",
+    "line": 111,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Sale price uses --color-sale #f87171 on white: 2.77:1 at 16px.",
+    "fix": "Darken --color-sale to #dc2626 (4.83:1)."
+  }
+]

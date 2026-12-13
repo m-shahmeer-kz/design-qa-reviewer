@@ -1,0 +1,34 @@
+[
+  {
+    "file": "index.html",
+    "line": 2,
+    "type": "html-lang",
+    "severity": "error",
+    "description": "<html> has no lang attribute (3.1.1).",
+    "fix": "Add lang=\"en\"."
+  },
+  {
+    "file": "index.html",
+    "line": 25,
+    "type": "keyboard",
+    "severity": "error",
+    "description": "MRR card is a <div> with onclick only: not focusable and not operable by keyboard (2.1.1).",
+    "fix": "Make it focusable and operable like the 'Active customers' card (role=\"button\" tabindex=\"0\" + Enter/Space handler), or wrap the content in a link to /reports/revenue."
+  },
+  {
+    "file": "styles.css",
+    "line": 96,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Card labels use --color-subtle #a0aec0 on white: 2.26:1, needs 4.5:1 (14px, all four cards).",
+    "fix": "Use color: var(--color-muted) (#475569, 7.58:1)."
+  },
+  {
+    "file": "styles.css",
+    "line": 118,
+    "type": "color-token",
+    "severity": "warning",
+    "description": ".trend-down uses raw #c2410c, not a token; the system's negative colour is --color-danger.",
+    "fix": "Use color: var(--color-danger) (#b91c1c)."
+  }
+]

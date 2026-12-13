@@ -1,0 +1,42 @@
+[
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 30,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Helper text text-gray-400 (#9ca3af) on white is 2.54:1 at 12px.",
+    "fix": "Use text-gray-600 (text-muted token, 7.56:1)."
+  },
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 50,
+    "type": "form-label",
+    "severity": "error",
+    "description": "CVC input has no label (placeholder only).",
+    "fix": "Add id=\"card-cvc\" and a <label className=\"sr-only\">Security code (CVC)</label>."
+  },
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 65,
+    "type": "keyboard",
+    "severity": "error",
+    "description": "'Apply' is a <span onClick>: not focusable, no button role, not keyboard operable.",
+    "fix": "Use <button type=\"button\">."
+  },
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 76,
+    "type": "color-token",
+    "severity": "warning",
+    "description": "Pay button uses arbitrary bg-[#6c4ab6], not in tokens.json (primary #2563eb).",
+    "fix": "Use bg-blue-600 hover:bg-blue-700 (primary / primary-hover)."
+  },
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 110,
+    "type": "type-token",
+    "severity": "warning",
+    "description": "text-[15px] is off the type scale (14/16).",
+    "fix": "Use text-sm."
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "file": "index.html",
+    "line": 28,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Side-nav link \"About\": rgba(255,255,255,.55) on #bd5d38 (bg-primary) at 16px = 2.39:1 (needs 4.5:1, WCAG 1.4.3). From .navbar-dark --bs-nav-link-color.",
+    "fix": "Use solid #fff for the nav links (white on #bd5d38 is 4.39:1, so also darken bg-primary to about #b35532 or darker) to reach 4.5:1."
+  },
+  {
+    "file": "index.html",
+    "line": 29,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Side-nav link \"Experience\": rgba(255,255,255,.55) on #bd5d38 (bg-primary) at 16px = 2.39:1 (needs 4.5:1, WCAG 1.4.3). From .navbar-dark --bs-nav-link-color.",
+    "fix": "Use solid #fff for the nav links (white on #bd5d38 is 4.39:1, so also darken bg-primary to about #b35532 or darker) to reach 4.5:1."
+  },
+  {
+    "file": "index.html",
+    "line": 30,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Side-nav link \"Education\": rgba(255,255,255,.55) on #bd5d38 (bg-primary) at 16px = 2.39:1 (needs 4.5:1, WCAG 1.4.3). From .navbar-dark --bs-nav-link-color.",
+    "fix": "Use solid #fff for the nav links (white on #bd5d38 is 4.39:1, so also darken bg-primary to about #b35532 or darker) to reach 4.5:1."
+  },
+  {
+    "file": "index.html",
+    "line": 31,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Side-nav link \"Skills\": rgba(255,255,255,.55) on #bd5d38 (bg-primary) at 16px = 2.39:1 (needs 4.5:1, WCAG 1.4.3). From .navbar-dark --bs-nav-link-color.",
+    "fix": "Use solid #fff for the nav links (white on #bd5d38 is 4.39:1, so also darken bg-primary to about #b35532 or darker) to reach 4.5:1."
+  },
+  {
+    "file": "index.html",
+    "line": 32,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Side-nav link \"Interests\": rgba(255,255,255,.55) on #bd5d38 (bg-primary) at 16px = 2.39:1 (needs 4.5:1, WCAG 1.4.3). From .navbar-dark --bs-nav-link-color.",
+    "fix": "Use solid #fff for the nav links (white on #bd5d38 is 4.39:1, so also darken bg-primary to about #b35532 or darker) to reach 4.5:1."
+  },
+  {
+    "file": "index.html",
+    "line": 33,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Side-nav link \"Awards\": rgba(255,255,255,.55) on #bd5d38 (bg-primary) at 16px = 2.39:1 (needs 4.5:1, WCAG 1.4.3). From .navbar-dark --bs-nav-link-color.",
+    "fix": "Use solid #fff for the nav links (white on #bd5d38 is 4.39:1, so also darken bg-primary to about #b35532 or darker) to reach 4.5:1."
+  },
+  {
+    "file": "index.html",
+    "line": 70,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Date \"March 2013 - Present\" span.text-primary (#bd5d38 on #fff, 16px) = 4.39:1 (needs 4.5:1, WCAG 1.4.3).",
+    "fix": "Darken the primary colour for text to #b85a35 or darker (e.g. #a94f2f) in .text-primary / --bs-primary-rgb."
+  },
+  {
+    "file": "index.html",
+    "line": 78,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Date \"December 2011 - March 2013\" span.text-primary (#bd5d38 on #fff, 16px) = 4.39:1 (needs 4.5:1, WCAG 1.4.3).",
+    "fix": "Darken the primary colour for text to #b85a35 or darker (e.g. #a94f2f) in .text-primary / --bs-primary-rgb."
+  },
+  {
+    "file": "index.html",
+    "line": 86,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Date \"July 2010 - December 2011\" span.text-primary (#bd5d38 on #fff, 16px) = 4.39:1 (needs 4.5:1, WCAG 1.4.3).",
+    "fix": "Darken the primary colour for text to #b85a35 or darker (e.g. #a94f2f) in .text-primary / --bs-primary-rgb."
+  },
+  {
+    "file": "index.html",
+    "line": 94,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Date \"September 2008 - June 2010\" span.text-primary (#bd5d38 on #fff, 16px) = 4.39:1 (needs 4.5:1, WCAG 1.4.3).",
+    "fix": "Darken the primary colour for text to #b85a35 or darker (e.g. #a94f2f) in .text-primary / --bs-primary-rgb."
+  },
+  {
+    "file": "index.html",
+    "line": 110,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Date \"August 2006 - May 2010\" span.text-primary (#bd5d38 on #fff, 16px) = 4.39:1 (needs 4.5:1, WCAG 1.4.3).",
+    "fix": "Darken the primary colour for text to #b85a35 or darker (e.g. #a94f2f) in .text-primary / --bs-primary-rgb."
+  },
+  {
+    "file": "index.html",
+    "line": 118,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Date \"August 2002 - May 2006\" span.text-primary (#bd5d38 on #fff, 16px) = 4.39:1 (needs 4.5:1, WCAG 1.4.3).",
+    "fix": "Darken the primary colour for text to #b85a35 or darker (e.g. #a94f2f) in .text-primary / --bs-primary-rgb."
+  },
+  {
+    "file": "index.html",
+    "line": 23,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Profile photo has alt=\"...\" and is the only visible content of the navbar-brand link at desktop width (the name span is d-lg-none), so the link is announced as \"...\" (WCAG 1.1.1 / 2.4.4).",
+    "fix": "Set alt=\"Clarence Taylor\" (or put visually-hidden name text in the link)."
+  },
+  {
+    "file": "index.html",
+    "line": 52,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Icon-only social link (<a class=\"social-icon\" href=\"#!\"> with only an <i> icon) has no accessible name (WCAG 4.1.2 / 2.4.4).",
+    "fix": "Add aria-label=\"LinkedIn\" to the <a> and aria-hidden=\"true\" to the icon."
+  },
+  {
+    "file": "index.html",
+    "line": 53,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Icon-only social link (<a class=\"social-icon\" href=\"#!\"> with only an <i> icon) has no accessible name (WCAG 4.1.2 / 2.4.4).",
+    "fix": "Add aria-label=\"GitHub\" to the <a> and aria-hidden=\"true\" to the icon."
+  },
+  {
+    "file": "index.html",
+    "line": 54,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Icon-only social link (<a class=\"social-icon\" href=\"#!\"> with only an <i> icon) has no accessible name (WCAG 4.1.2 / 2.4.4).",
+    "fix": "Add aria-label=\"Twitter\" to the <a> and aria-hidden=\"true\" to the icon."
+  },
+  {
+    "file": "index.html",
+    "line": 55,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Icon-only social link (<a class=\"social-icon\" href=\"#!\"> with only an <i> icon) has no accessible name (WCAG 4.1.2 / 2.4.4).",
+    "fix": "Add aria-label=\"Facebook\" to the <a> and aria-hidden=\"true\" to the icon."
+  }
+]

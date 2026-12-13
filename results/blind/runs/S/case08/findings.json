@@ -1,0 +1,34 @@
+[
+  {
+    "file": "index.html",
+    "line": 64,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Modal hint uses --color-faint #a3a3a3 on white: 2.52:1, needs 4.5:1 (14px).",
+    "fix": "Use color: var(--color-muted) (#595959, 7.0:1)."
+  },
+  {
+    "file": "index.html",
+    "line": 77,
+    "type": "focus-visible",
+    "severity": "error",
+    "description": ".modal-close:focus { outline: none } removes the focus indicator with no replacement.",
+    "fix": "Remove it and add .modal-close:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }."
+  },
+  {
+    "file": "index.html",
+    "line": 117,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Dialog close button is icon-only with no accessible name.",
+    "fix": "Add aria-label=\"Close\" and aria-hidden=\"true\" focusable=\"false\" on the svg."
+  },
+  {
+    "file": "index.html",
+    "line": 130,
+    "type": "tabindex",
+    "severity": "error",
+    "description": "tabindex=\"2\" on 'Archive project' puts it ahead of every other control, so focus order no longer follows the visual order (2.4.3).",
+    "fix": "Remove the tabindex attribute."
+  }
+]

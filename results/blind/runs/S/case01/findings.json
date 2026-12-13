@@ -1,0 +1,34 @@
+[
+  {
+    "file": "Hero.jsx",
+    "line": 37,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Small print 'No credit card required' uses text-gray-400 (#9ca3af) on white: 2.54:1, needs 4.5:1 (12px text).",
+    "fix": "Use text-gray-500 (#6b7280, 4.83:1) or darker."
+  },
+  {
+    "file": "Hero.jsx",
+    "line": 42,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Product dashboard screenshot <img> has no alt attribute; screen readers announce the file name.",
+    "fix": "Add alt describing the screenshot, e.g. alt=\"Tandem dashboard showing a meeting summary with action items\"."
+  },
+  {
+    "file": "Features.jsx",
+    "line": 47,
+    "type": "link-purpose",
+    "severity": "warning",
+    "description": "Three identical 'Read more' links (one per feature) are indistinguishable in a links list; the feature name is not part of the link text or name.",
+    "fix": "Include the feature name, e.g. 'Read more<span class=\"sr-only\"> about {feature.name}</span>'."
+  },
+  {
+    "file": "Hero.jsx",
+    "line": 15,
+    "type": "color-token",
+    "severity": "warning",
+    "description": "Badge background bg-[#6b5b95] is an arbitrary hex outside the Tailwind palette; the page's brand colour is indigo.",
+    "fix": "Use a palette colour, e.g. bg-indigo-600 (white text 6.29:1)."
+  }
+]

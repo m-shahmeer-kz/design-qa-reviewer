@@ -1,0 +1,50 @@
+[
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 30,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Email hint text-gray-400 (#9ca3af) on white: 2.54:1, needs 4.5:1 (12px).",
+    "fix": "Use text-gray-600 (#4b5563, token text-muted)."
+  },
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 50,
+    "type": "form-label",
+    "severity": "error",
+    "description": "CVC input has no label (placeholder only), unlike card number and expiry.",
+    "fix": "Add <label htmlFor=\"card-cvc\" className=\"sr-only\">Security code (CVC)</label> and id=\"card-cvc\"."
+  },
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 65,
+    "type": "keyboard",
+    "severity": "error",
+    "description": "'Apply' promo control is a <span> with onClick: not focusable or keyboard-operable, no button role.",
+    "fix": "Use <button type=\"button\" onClick={applyPromo}>."
+  },
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 76,
+    "type": "color-token",
+    "severity": "warning",
+    "description": "Pay button uses bg-[#6c4ab6], a purple outside the token palette; primary is #2563eb.",
+    "fix": "Use bg-blue-600 (token primary) with hover:bg-blue-700 (primary-hover)."
+  },
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 110,
+    "type": "type-token",
+    "severity": "warning",
+    "description": "text-[15px] is off the type scale (12/14/16/18/20/24).",
+    "fix": "Use text-sm (14px)."
+  },
+  {
+    "file": "CheckoutForm.tsx",
+    "line": 116,
+    "type": "color-token",
+    "severity": "warning",
+    "description": "Discount row hard-codes text-[#2563eb] instead of the primary token class.",
+    "fix": "Use text-blue-600 (token primary)."
+  }
+]

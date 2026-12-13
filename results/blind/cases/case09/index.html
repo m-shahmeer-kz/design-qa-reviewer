@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How we cut our hosting bill by 62% · The Parcelry Engineering Blog</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="/blog">Parcelry Engineering</a>
+    </header>
+
+    <main>
+      <article class="article">
+        <h1>How we cut our hosting bill by 62% without a rewrite</h1>
+        <p class="dek">
+          Moving a seven-year-old Rails monolith off a PaaS, one boring step at a time.
+        </p>
+
+        <div class="byline">
+          <img src="/authors/marta-esposito.jpg" alt="" />
+          <span>Marta Esposito · Staff Engineer · 12 min read</span>
+        </div>
+
+        <p>
+          At the start of the year our platform bill had quietly grown past our
+          payroll for the infrastructure team. Nothing was broken, which is
+          exactly why nobody had looked at it closely.
+        </p>
+
+        <h3>Why we left our PaaS</h3>
+        <p>
+          The platform served us well while we were twelve engineers. At sixty,
+          we were paying for convenience we no longer used: per-dyno pricing,
+          add-ons we had outgrown and a database tier sized for a peak we hit
+          twice a year.
+        </p>
+        <p>
+          We wrote down every assumption before touching anything. If you want
+          the template we used for that inventory,
+          <a href="/blog/infra-inventory-template">click here</a>.
+        </p>
+
+        <figure>
+          <img src="/blog/images/monthly-cost-2025.png" width="1360" height="720" />
+          <figcaption>Monthly infrastructure spend, January to December 2025.</figcaption>
+        </figure>
+
+        <h2>Moving one service at a time</h2>
+        <p>
+          Instead of a big-bang migration we put every service behind the same
+          load balancer and shifted traffic in 5% increments. The
+          <code>X-Backend</code> header told us which side served each request.
+        </p>
+
+        <blockquote>
+          “The most valuable thing we built was the rollback button, and we
+          pressed it eleven times.”
+        </blockquote>
+
+        <h2>What we would do differently</h2>
+        <p>
+          We underestimated how many cron jobs lived only in a dashboard. The
+          full checklist is in our
+          <a href="/blog/paas-migration-checklist">PaaS migration checklist</a>,
+          including the scripts we used to export scheduled jobs.
+        </p>
+      </article>
+    </main>
+  </body>
+</html>

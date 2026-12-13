@@ -1,0 +1,9 @@
+2fc3db0d0d510fc9337588dddb56b300348eadd2543b82c7bdac08cb6276c0df  ./SKILL.md
+32ce706acc51d6961e82ffeaf4766e15f16cb74adab3b9e61901272d1f339064  ./references/design-review-guide.md
+b65dadf7e23ef73c4a17ddcb9fe799a621153bb7bfd1d53e3f4df52bb8d63d46  ./references/fix-patterns.md
+5d080c7d0c1beabcc2830369619f4931670c692d6de013a92175d26056792ced  ./references/manual-checklist.md
+522caa7fa3787c42be3d8560e5a47998be652fa1bfef35b9bed0390845a45f5b  ./references/wcag-quick-reference.md
+aa23e8d53d11147d53a95b0ffaa81d1a77972c6a7083a9797a77ffbeaaa76cc6  ./scripts/colors.py
+f699e00df0db0ae61e5c8e47657619bc15dc87da0b36236a6ff87b65153b7a54  ./scripts/designqa.py
+e9d0958499f38058dbb4a726ce916203a2140f7afc4749ebd16302a33e1f60ed  ./scripts/model.py
+03ede78a839a475368357641cd08eb89ba9469b9ffddf24c5901ec064ea8f900  ./scripts/render.py

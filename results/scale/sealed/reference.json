@@ -1,0 +1,359 @@
+{
+ "coming-soon": {
+  "violations": [
+   {
+    "class": "control-name",
+    "axe_rule": "link-name",
+    "line": 68,
+    "dq": "38",
+    "html": "<a data-dqid=\"38\" class=\"btn btn-dark m-3\" href=\"#!\"><i data-dqid=\"39\" class=\"fab fa-twitter\"></i></a>"
+   },
+   {
+    "class": "control-name",
+    "axe_rule": "link-name",
+    "line": 69,
+    "dq": "40",
+    "html": "<a data-dqid=\"40\" class=\"btn btn-dark m-3\" href=\"#!\"><i data-dqid=\"41\" class=\"fab fa-facebook-f\"></i></a>"
+   },
+   {
+    "class": "control-name",
+    "axe_rule": "link-name",
+    "line": 70,
+    "dq": "42",
+    "html": "<a data-dqid=\"42\" class=\"btn btn-dark m-3\" href=\"#!\"><i data-dqid=\"43\" class=\"fab fa-instagram\"></i></a>"
+   }
+  ],
+  "needs_review": [
+   {
+    "class": "contrast",
+    "line": 26,
+    "html": "<h1 data-dqid=\"19\" class=\"fst-italic lh-1 mb-4\">Our Website is Coming Soon</h1>"
+   },
+   {
+    "class": "contrast",
+    "line": 27,
+    "html": "<p data-dqid=\"20\" class=\"mb-5\">We're working hard to finish the development of this site. Sign up below to receive updates and to be notifie"
+   },
+   {
+    "class": "contrast",
+    "line": 38,
+    "html": "<input data-dqid=\"24\" class=\"form-control\" id=\"email\" type=\"email\" placeholder=\"Enter email address...\" aria-label=\"Enter email address...\" "
+   },
+   {
+    "class": "contrast",
+    "line": 39,
+    "html": "<button data-dqid=\"26\" class=\"btn btn-primary disabled\" id=\"submitButton\" type=\"submit\">Notify Me!</button>"
+   }
+  ],
+  "other_axe_rules": [
+   "region"
+  ]
+ },
+ "grayscale": {
+  "violations": [
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 43,
+    "dq": "32",
+    "html": "<a data-dqid=\"32\" class=\"btn btn-primary\" href=\"#about\">Get Started</a>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 73,
+    "dq": "49",
+    "html": "<p data-dqid=\"49\" class=\"text-black-50 mb-0\">Grayscale is open source and MIT licensed. This means you can use it for any project - even com"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 161,
+    "dq": "98",
+    "html": "<div data-dqid=\"98\" class=\"small text-black-50\">4923 Market Street, Orlando FL</div>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 171,
+    "dq": "106",
+    "html": "<a data-dqid=\"106\" href=\"#!\">hello@yourdomain.com</a>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 181,
+    "dq": "113",
+    "html": "<div data-dqid=\"113\" class=\"small text-black-50\">+1 (555) 902-8832</div>"
+   },
+   {
+    "class": "heading-order",
+    "axe_rule": "heading-order",
+    "line": 72,
+    "dq": "48",
+    "html": "<h4 data-dqid=\"48\">Shoreline</h4>"
+   },
+   {
+    "class": "heading-order",
+    "axe_rule": "heading-order",
+    "line": 159,
+    "dq": "96",
+    "html": "<h4 data-dqid=\"96\" class=\"text-uppercase m-0\">Address</h4>"
+   },
+   {
+    "class": "control-name",
+    "axe_rule": "link-name",
+    "line": 187,
+    "dq": "115",
+    "html": "<a data-dqid=\"115\" class=\"mx-2\" href=\"#!\"><i data-dqid=\"116\" class=\"fab fa-twitter\"></i></a>"
+   },
+   {
+    "class": "control-name",
+    "axe_rule": "link-name",
+    "line": 188,
+    "dq": "117",
+    "html": "<a data-dqid=\"117\" class=\"mx-2\" href=\"#!\"><i data-dqid=\"118\" class=\"fab fa-facebook-f\"></i></a>"
+   },
+   {
+    "class": "control-name",
+    "axe_rule": "link-name",
+    "line": 189,
+    "dq": "119",
+    "html": "<a data-dqid=\"119\" class=\"mx-2\" href=\"#!\"><i data-dqid=\"120\" class=\"fab fa-github\"></i></a>"
+   }
+  ],
+  "needs_review": [
+   {
+    "class": "contrast",
+    "line": 22,
+    "html": "<a data-dqid=\"15\" class=\"navbar-brand\" href=\"#page-top\">Start Bootstrap</a>"
+   },
+   {
+    "class": "contrast",
+    "line": 29,
+    "html": "<a data-dqid=\"21\" class=\"nav-link\" href=\"#about\">About</a>"
+   },
+   {
+    "class": "contrast",
+    "line": 30,
+    "html": "<a data-dqid=\"23\" class=\"nav-link\" href=\"#projects\">Projects</a>"
+   },
+   {
+    "class": "contrast",
+    "line": 31,
+    "html": "<a data-dqid=\"25\" class=\"nav-link\" href=\"#signup\">Contact</a>"
+   },
+   {
+    "class": "contrast",
+    "line": 41,
+    "html": "<h1 data-dqid=\"30\" class=\"mx-auto my-0 text-uppercase\">Grayscale</h1>"
+   },
+   {
+    "class": "contrast",
+    "line": 42,
+    "html": "<h2 data-dqid=\"31\" class=\"text-white-50 mx-auto mt-2 mb-5\">A free, responsive, one page Bootstrap theme created by Start Bootstrap.</h2>"
+   },
+   {
+    "class": "contrast",
+    "line": 53,
+    "html": "<h2 data-dqid=\"37\" class=\"text-white mb-4\">Built with Bootstrap 5</h2>"
+   },
+   {
+    "class": "contrast",
+    "line": 54,
+    "html": "<p data-dqid=\"38\" class=\"text-white-50\">"
+   },
+   {
+    "class": "contrast",
+    "line": 56,
+    "html": "<a data-dqid=\"39\" href=\"https://startbootstrap.com/theme/grayscale/\">the preview page.</a>"
+   },
+   {
+    "class": "contrast",
+    "line": 113,
+    "html": "<h2 data-dqid=\"73\" class=\"text-white mb-5\">Subscribe to receive updates!</h2>"
+   },
+   {
+    "class": "contrast",
+    "line": 125,
+    "html": "<button data-dqid=\"79\" class=\"btn btn-primary disabled\" id=\"submitButton\" type=\"submit\">Notify Me!</button>"
+   }
+  ],
+  "other_axe_rules": [
+   "landmark-one-main",
+   "region"
+  ]
+ },
+ "new-age": {
+  "violations": [
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 51,
+    "dq": "37",
+    "html": "<p data-dqid=\"37\" class=\"lead fw-normal text-muted mb-5\">Launch your mobile app landing page faster with this free, open source theme from S"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 181,
+    "dq": "117",
+    "html": "<p data-dqid=\"117\" class=\"lead fw-normal text-muted mb-5 mb-lg-0\">This section is perfect for featuring some information about your applicat"
+   },
+   {
+    "class": "heading-order",
+    "axe_rule": "heading-order",
+    "line": 111,
+    "dq": "76",
+    "html": "<h3 data-dqid=\"76\" class=\"font-alt\">Device Mockups</h3>"
+   }
+  ],
+  "needs_review": [
+   {
+    "class": "contrast",
+    "line": 94,
+    "html": "<div data-dqid=\"65\" class=\"h2 fs-1 text-white mb-4\">\"An intuitive solution to a common problem that we all face, wrapped up in a single app!"
+   },
+   {
+    "class": "contrast",
+    "line": 193,
+    "html": "<h2 data-dqid=\"124\" class=\"text-white display-1 lh-1 mb-4\">\n                        Stop waiting.\n                        <br data-dqid=\"125"
+   },
+   {
+    "class": "contrast",
+    "line": 198,
+    "html": "<a data-dqid=\"126\" class=\"btn btn-outline-light py-3 px-4 rounded-pill\" href=\"https://startbootstrap.com/theme/new-age\" target=\"_blank\">Down"
+   },
+   {
+    "class": "contrast",
+    "line": 205,
+    "html": "<h2 data-dqid=\"129\" class=\"text-center text-white font-alt mb-4\">Get the app now!</h2>"
+   }
+  ],
+  "other_axe_rules": [
+   "landmark-one-main",
+   "region"
+  ]
+ },
+ "resume": {
+  "violations": [
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 28,
+    "dq": "23",
+    "html": "<a data-dqid=\"23\" class=\"nav-link js-scroll-trigger\" href=\"#about\">About</a>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 29,
+    "dq": "25",
+    "html": "<a data-dqid=\"25\" class=\"nav-link js-scroll-trigger\" href=\"#experience\">Experience</a>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 30,
+    "dq": "27",
+    "html": "<a data-dqid=\"27\" class=\"nav-link js-scroll-trigger\" href=\"#education\">Education</a>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 31,
+    "dq": "29",
+    "html": "<a data-dqid=\"29\" class=\"nav-link js-scroll-trigger\" href=\"#skills\">Skills</a>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 32,
+    "dq": "31",
+    "html": "<a data-dqid=\"31\" class=\"nav-link js-scroll-trigger\" href=\"#interests\">Interests</a>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 33,
+    "dq": "33",
+    "html": "<a data-dqid=\"33\" class=\"nav-link js-scroll-trigger\" href=\"#awards\">Awards</a>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 70,
+    "dq": "61",
+    "html": "<span data-dqid=\"61\" class=\"text-primary\">March 2013 - Present</span>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 78,
+    "dq": "68",
+    "html": "<span data-dqid=\"68\" class=\"text-primary\">December 2011 - March 2013</span>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 86,
+    "dq": "75",
+    "html": "<span data-dqid=\"75\" class=\"text-primary\">July 2010 - December 2011</span>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 94,
+    "dq": "82",
+    "html": "<span data-dqid=\"82\" class=\"text-primary\">September 2008 - June 2010</span>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 110,
+    "dq": "94",
+    "html": "<span data-dqid=\"94\" class=\"text-primary\">August 2006 - May 2010</span>"
+   },
+   {
+    "class": "contrast",
+    "axe_rule": "color-contrast",
+    "line": 118,
+    "dq": "101",
+    "html": "<span data-dqid=\"101\" class=\"text-primary\">August 2002 - May 2006</span>"
+   },
+   {
+    "class": "control-name",
+    "axe_rule": "link-name",
+    "line": 52,
+    "dq": "43",
+    "html": "<a data-dqid=\"43\" class=\"social-icon\" href=\"#!\"><i data-dqid=\"44\" class=\"fab fa-linkedin-in\"></i></a>"
+   },
+   {
+    "class": "control-name",
+    "axe_rule": "link-name",
+    "line": 53,
+    "dq": "45",
+    "html": "<a data-dqid=\"45\" class=\"social-icon\" href=\"#!\"><i data-dqid=\"46\" class=\"fab fa-github\"></i></a>"
+   },
+   {
+    "class": "control-name",
+    "axe_rule": "link-name",
+    "line": 54,
+    "dq": "47",
+    "html": "<a data-dqid=\"47\" class=\"social-icon\" href=\"#!\"><i data-dqid=\"48\" class=\"fab fa-twitter\"></i></a>"
+   },
+   {
+    "class": "control-name",
+    "axe_rule": "link-name",
+    "line": 55,
+    "dq": "49",
+    "html": "<a data-dqid=\"49\" class=\"social-icon\" href=\"#!\"><i data-dqid=\"50\" class=\"fab fa-facebook-f\"></i></a>"
+   }
+  ],
+  "needs_review": [],
+  "other_axe_rules": [
+   "landmark-one-main",
+   "region"
+  ]
+ }
+}

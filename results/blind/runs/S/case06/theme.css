@@ -1,0 +1,30 @@
+:root {
+  --color-brand: #047857;
+  --color-brand-dark: #065f46;
+  --color-ink: #1c1917;
+  --color-ink-muted: #57534e;
+  --color-sale: #dc2626;
+  --color-line: #e7e5e4;
+  --color-card: #ffffff;
+  --color-page: #fafaf9;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-2xl: 24px;
+}
+
+body {
+  margin: 0;
+  font-family: "Work Sans", system-ui, sans-serif;
+  color: var(--color-ink);
+  background: var(--color-page);
+}

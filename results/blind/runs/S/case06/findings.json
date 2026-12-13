@@ -1,0 +1,42 @@
+[
+  {
+    "file": "ProductCard.svelte",
+    "line": 14,
+    "type": "img-alt",
+    "severity": "error",
+    "description": "Product thumbnail <img> has no alt attribute.",
+    "fix": "Add alt={product.name} (or alt=\"\" since the name follows as a link; name is more useful here)."
+  },
+  {
+    "file": "ProductCard.svelte",
+    "line": 15,
+    "type": "control-name",
+    "severity": "error",
+    "description": "Wishlist (heart) button is icon-only with no accessible name or state.",
+    "fix": "Add aria-label={`Save ${product.name}`} and aria-pressed={saved}; aria-hidden=\"true\" on the svg."
+  },
+  {
+    "file": "ProductCard.svelte",
+    "line": 111,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Sale price uses --color-sale #f87171 on white: 2.77:1, needs 4.5:1 (16px/600).",
+    "fix": "Darken the token: --color-sale: #dc2626 (4.83:1) in theme.css."
+  },
+  {
+    "file": "ProductCard.svelte",
+    "line": 47,
+    "type": "link-purpose",
+    "severity": "warning",
+    "description": "Each card has a 'More' link; out of context all are identical and don't say what they lead to.",
+    "fix": "Add the product name, e.g. 'More<span class=\"sr-only\"> about {product.name}</span>' or 'Details'."
+  },
+  {
+    "file": "ProductList.svelte",
+    "line": 93,
+    "type": "spacing-token",
+    "severity": "warning",
+    "description": "Grid gap hard-codes 24px instead of the spacing token.",
+    "fix": "Use gap: var(--space-6)."
+  }
+]

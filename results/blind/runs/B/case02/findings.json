@@ -1,0 +1,42 @@
+[
+  {
+    "file": "index.html",
+    "line": 5,
+    "type": "zoom",
+    "severity": "error",
+    "description": "Viewport meta sets maximum-scale=1 and user-scalable=no, blocking pinch zoom (1.4.4).",
+    "fix": "Use content=\"width=device-width, initial-scale=1\"."
+  },
+  {
+    "file": "index.html",
+    "line": 19,
+    "type": "heading-order",
+    "severity": "error",
+    "description": "Plan names jump from h1 to h3 (no h2), skipping a heading level.",
+    "fix": "Use h2 for the plan names (and update the .plan-card h3 selector)."
+  },
+  {
+    "file": "styles.css",
+    "line": 71,
+    "type": "spacing-token",
+    "severity": "warning",
+    "description": "padding: 22px is off the spacing scale (24px = --space-5).",
+    "fix": "padding: var(--space-5)."
+  },
+  {
+    "file": "styles.css",
+    "line": 93,
+    "type": "contrast",
+    "severity": "error",
+    "description": "Badge white text on --color-accent #f59e0b is 2.15:1 at 12px.",
+    "fix": "Use dark text (var(--color-text), ~8:1) on the amber badge."
+  },
+  {
+    "file": "styles.css",
+    "line": 106,
+    "type": "type-token",
+    "severity": "warning",
+    "description": "font-size: 15px is not on the type scale (14/16).",
+    "fix": "font-size: var(--font-sm)."
+  }
+]
